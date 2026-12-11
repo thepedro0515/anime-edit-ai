@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://thepedro0515.github.io/anime-edit-ai/sitemap.xml
