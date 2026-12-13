@@ -1,7 +1,7 @@
 {
- "version": "3.11.0",
- "notas": "Cuentas de usuario y plan Pro (se activan cuando estén configuradas). Marca de agua y límites del plan gratis.",
- "url": "https://thepedro0515.github.io/anime-edit-ai/actualizaciones/aea-3.11.0.zip",
- "sha256": "75f35f23bf8be9de623189fa6b244959a55e777a190db93b2a7b4f474537e23f",
- "tamano": 240317
+ "version": "3.12.0",
+ "notas": "Edits más pro: imagen más clara y pareja (sin tintes ni oscuridad), cortes con ritmo humano, transiciones y efectos solo donde importan. Usa menos gráfica, RAM y procesador (el PC se puede seguir usando mientras hace un edit).",
+ "url": "https://thepedro0515.github.io/anime-edit-ai/actualizaciones/aea-3.12.0.zip",
+ "sha256": "1ac0778a42fa738153c14a90c0d89741470529abc27ffd69cce2cb3a745bfff8",
+ "tamano": 299289
 }
