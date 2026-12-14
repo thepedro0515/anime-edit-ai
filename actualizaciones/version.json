@@ -1,7 +1,7 @@
 {
- "version": "3.23.1",
- "notas": "3.23.1: intros con personajes de nombre corto (como «D»): ya no acepta cualquier video del anime ni de otro anime con la misma letra.",
- "url": "https://thepedro0515.github.io/anime-edit-ai/actualizaciones/aea-3.23.1.zip",
- "sha256": "616095022cca00757aa44fe6a62af1658e6f5cded96f7d16932629797d94138f",
- "tamano": 1822752
+ "version": "3.24.0",
+ "notas": "3.24.0: Golpe exacto en el beat (la IA encuentra todos los impactos de cada escena —golpes, destellos, espadazos, por imagen y por sonido— y los hace caer en los golpes de la música, al cuadro) y Gancho del primer segundo (el edit abre con la escena que más frena el scroll, elegida por la IA de visión, sin fundido desde negro).",
+ "url": "https://thepedro0515.github.io/anime-edit-ai/actualizaciones/aea-3.24.0.zip",
+ "sha256": "1a333ec594b2a13df4a9741cab18f71a581118654b4ff12eea490a3cb69b758e",
+ "tamano": 1841588
 }
