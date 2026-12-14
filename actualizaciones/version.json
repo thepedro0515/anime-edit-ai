@@ -1,7 +1,7 @@
 {
- "version": "3.20.0",
- "notas": "3.20 — la IA edita más como tú:\n• Tu ojo: aprende qué escenas eliges (las que cambias en el editor, tus 👍/👎 y lo que mejor funciona en TikTok) y las prefiere en los edits nuevos.\n• Cámara que sigue al personaje: paneo suave hacia él y los zooms de los golpes van hacia su cara.\n• Twixtor: en los golpes llega rápido, el impacto pasa en cámara súper lenta justo en el beat y sale acelerando. También como velocidad en el editor.",
- "url": "https://thepedro0515.github.io/anime-edit-ai/actualizaciones/aea-3.20.0.zip",
- "sha256": "00d6ddca0f8ae87f8ff9ae789d962766437cdf84ea8ceb175c85de013c677812",
- "tamano": 1742189
+ "version": "3.21.0",
+ "notas": "3.21 — edits que suenan y cuentan algo:\n• Sonido de la acción: los golpes, espadazos y explosiones del propio anime suenan justo cuando se ven (respetando la cámara lenta y el Twixtor).\n• Mini historia: además de la frase antes del drop, una frase al inicio y otra al final con la voz original del personaje; subtítulos en español si tienes Claude o la IA local.",
+ "url": "https://thepedro0515.github.io/anime-edit-ai/actualizaciones/aea-3.21.0.zip",
+ "sha256": "cadd4122404d60a3b5d09e7616c5f703ef8f8a2d796b6d21a94bedd4964635f5",
+ "tamano": 1757211
 }
