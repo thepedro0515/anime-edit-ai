@@ -1,7 +1,7 @@
 {
- "version": "3.22.2",
- "notas": "3.22.2: el radar baja solo el audio de la tendencia y, si ese video no se puede, busca la canción; la IA local nombra mejor las canciones.",
- "url": "https://thepedro0515.github.io/anime-edit-ai/actualizaciones/aea-3.22.2.zip",
- "sha256": "6c038659ec21703f64e809243e2f8b905c34d6421497f96b953a1d0f94480d3f",
- "tamano": 1810173
+ "version": "3.22.3",
+ "notas": "3.22.3: lo que hizo «Editar hablando» queda escrito debajo de la barra hasta la próxima orden.",
+ "url": "https://thepedro0515.github.io/anime-edit-ai/actualizaciones/aea-3.22.3.zip",
+ "sha256": "07d4924d54deed2b6044ad97416efc3bb9d21366f84de0bf486eb3c7e5eae725",
+ "tamano": 1810760
 }
