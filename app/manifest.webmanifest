@@ -1,0 +1,16 @@
+{
+  "name": "Anime Edit AI",
+  "short_name": "Anime Edit",
+  "description": "Edits de anime al ritmo: en tu teléfono o con toda la IA de tu PC.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#08070f",
+  "theme_color": "#08070f",
+  "lang": "es",
+  "icons": [
+    {"src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any maskable"},
+    {"src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable"}
+  ]
+}

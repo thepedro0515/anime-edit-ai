@@ -1,7 +1,7 @@
 {
- "version": "3.18.0",
- "notas": "Gran actualización (3.18):\n• Nueva interfaz «neón anime»: magenta y cian, títulos grandes y vistas previas animadas de cada modo.\n• Plantilla exacta: copia un edit de ejemplo corte por corte (tiempos, transiciones, efectos y velocidad) con tus escenas.\n• Cortes que encajan: el movimiento sigue hacia el mismo lado entre escenas (voltea alguna si hace falta).\n• Frase del anime: antes del drop se escucha una frase con la voz original del personaje y la música baja.\n• Ultra IA renovado: plantilla exacta, modos del director, frase del anime, letra que sigue al personaje, 2K y reescalado, y estilos aprendidos de TikTok.",
- "url": "https://thepedro0515.github.io/anime-edit-ai/actualizaciones/aea-3.18.0.zip",
- "sha256": "749ed109e370f1ddb7b8f1637ebaf03300a84e2d90a886493c78a79d23767235",
- "tamano": 1043088
+ "version": "3.19.0",
+ "notas": "Anime Edit AI en tu celular (3.19):\n• App para Android y iPhone: ábrela desde el navegador y agrégala a la pantalla de inicio.\n• «Con mi PC»: eliges canción, clips y modo en el celular; tu PC hace el edit con toda la IA y el video vuelve al celular para compartirlo en TikTok. Actívalo en Ajustes → Usar desde el celular y escanea el código.\n• «En este teléfono»: edita sin la PC (cortes al ritmo, drop, efectos y transiciones de cada modo).\n• Fuera de casa: opción de túnel seguro para usar tu PC desde cualquier red.",
+ "url": "https://thepedro0515.github.io/anime-edit-ai/actualizaciones/aea-3.19.0.zip",
+ "sha256": "d80f80abfbc3e6eda9502a0e7a19423b4210447129fea4527a33e95ded2390b9",
+ "tamano": 1387990
 }

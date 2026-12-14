@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no">
+<meta name="theme-color" content="#08070f">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Anime Edit">
+<title>Anime Edit AI</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon-192.png">
+<link rel="apple-touch-icon" href="icon-192.png">
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<div id="app">
+
+  <!-- ===================== INICIO ===================== -->
+  <section id="v-inicio" class="view active">
+    <header class="brand">
+      <img src="icon-192.png" alt="" class="logo">
+      <div><div class="appname">Anime Edit AI</div><div class="small" id="pc-chip">Sin conectar a tu PC</div></div>
+    </header>
+    <h1 class="hero">¿Qué editamos hoy?</h1>
+    <p class="sub">Canción, clips y un modo. En minutos tienes un edit que corta al ritmo, listo para TikTok.</p>
+
+    <div class="strip" id="hero-strip"></div>
+
+    <button class="choice" id="go-local">
+      <span class="ch-ico">📱</span>
+      <span class="ch-txt"><b>En este teléfono</b><small>Sin PC. Cortes al ritmo, efectos, transiciones y texto.</small></span>
+    </button>
+    <button class="choice pc" id="go-pc">
+      <span class="ch-ico">🖥️</span>
+      <span class="ch-txt"><b>Con mi PC</b><small id="pc-sub">Toda la IA: escenas épicas, frase del anime, letra, 2K…</small></span>
+    </button>
+
+    <div id="pc-help" class="card hidden">
+      <b>Conecta tu PC</b>
+      <ol class="small">
+        <li>En la app de tu PC: <b>Ajustes → Usar desde el celular</b> y activa «Permitir que mi celular use esta PC».</li>
+        <li>Escanea el código «En casa» con la cámara del celular (mismo Wi-Fi) o «Fuera de casa».</li>
+        <li>Se abre esta app conectada a tu PC. Agrégala a la pantalla de inicio desde el menú del navegador.</li>
+      </ol>
+    </div>
+
+    <div id="pc-edits" class="hidden">
+      <div class="row-between"><h2>Mis edits en la PC</h2><button class="link" id="refresh-edits">Actualizar</button></div>
+      <div class="grid" id="edits-grid"></div>
+    </div>
+    <p class="install small hidden" id="install-tip"></p>
+  </section>
+
+  <!-- ===================== CREAR ===================== -->
+  <section id="v-crear" class="view">
+    <header class="top"><button class="back" data-back>‹</button><h1 class="title" id="crear-title">Crear edit</h1></header>
+    <div class="where small" id="crear-where"></div>
+
+    <div class="card step">
+      <div class="step-h"><span class="num">1</span><b>Canción</b></div>
+      <label class="pick"><input type="file" id="in-song" accept="audio/*,video/*"><span id="song-name">Elegir canción (MP3, M4A, WAV o un video)</span></label>
+      <canvas id="song-wave" class="wave hidden" height="60"></canvas>
+      <div class="small" id="song-info"></div>
+    </div>
+
+    <div class="card step">
+      <div class="step-h"><span class="num">2</span><b>Clips de anime</b></div>
+      <label class="pick"><input type="file" id="in-clips" accept="video/*" multiple><span id="clips-name">Elegir clips (puedes elegir varios)</span></label>
+      <div class="chips" id="clips-list"></div>
+    </div>
+
+    <div class="card step">
+      <div class="step-h"><span class="num">3</span><b>Modo</b></div>
+      <div class="modes" id="modes"></div>
+    </div>
+
+    <div class="card step">
+      <div class="step-h"><span class="num">4</span><b>Detalles</b></div>
+      <div class="field">Duración</div>
+      <div class="seg" id="seg-dur"><button data-v="10">10 s</button><button data-v="15" class="on">15 s</button><button data-v="20">20 s</button><button data-v="30">30 s</button></div>
+      <div class="field">Personaje (opcional)</div>
+      <input type="text" id="in-pj" placeholder="Ej.: Gojo Satoru — sale como texto en el drop">
+      <div class="pc-only">
+        <div class="field">Anime (opcional)</div>
+        <input type="text" id="in-anime" placeholder="Ej.: Jujutsu Kaisen">
+        <div class="field">Calidad</div>
+        <div class="seg" id="seg-q"><button data-v="tiktok">TikTok</button><button data-v="1080" class="on">1080p</button><button data-v="1440">2K <i class="pro">PRO</i></button></div>
+        <label class="tg"><input type="checkbox" id="tg-voz" checked><span></span>Frase del anime antes del drop</label>
+        <label class="tg"><input type="checkbox" id="tg-letra"><span></span>Letra que sigue al personaje</label>
+        <label class="tg"><input type="checkbox" id="tg-intro"><span></span>Intro con una escena real <i class="pro">PRO</i></label>
+      </div>
+      <div class="local-only">
+        <div class="field">Calidad</div>
+        <div class="seg" id="seg-lq"><button data-v="normal" class="on">720p (rápido)</button><button data-v="alta">1080p</button></div>
+      </div>
+    </div>
+
+    <button class="primary" id="btn-crear" disabled>Crear edit</button>
+    <p class="small center" id="crear-hint">Elige la canción y al menos un clip.</p>
+  </section>
+
+  <!-- ===================== PROGRESO ===================== -->
+  <section id="v-progreso" class="view">
+    <header class="top"><h1 class="title">Creando tu edit</h1></header>
+    <div class="stage" id="p-stage">Preparando…</div>
+    <div class="bar"><i id="p-bar"></i></div>
+    <div class="preview-wrap"><canvas id="render-canvas"></canvas></div>
+    <pre class="log" id="p-log"></pre>
+    <p class="small center" id="p-tip">Deja la pantalla encendida y la app abierta mientras se graba.</p>
+    <button class="ghost" id="btn-cancel">Cancelar</button>
+  </section>
+
+  <!-- ===================== RESULTADO ===================== -->
+  <section id="v-resultado" class="view">
+    <header class="top"><button class="back" data-home>‹</button><h1 class="title">¡Listo!</h1></header>
+    <video id="r-video" controls playsinline loop></video>
+    <div class="small center" id="r-info"></div>
+    <button class="primary" id="btn-share">Compartir en TikTok</button>
+    <div class="row2">
+      <a class="ghost btn" id="btn-save" download>Guardar</a>
+      <button class="ghost" id="btn-again">Otra versión</button>
+    </div>
+    <button class="link" data-home>Hacer otro edit</button>
+  </section>
+</div>
+<div id="toast"></div>
+<script src="motor.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
