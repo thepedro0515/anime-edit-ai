@@ -41,15 +41,21 @@
       <b>Conecta tu PC</b>
       <ol class="small">
         <li>En la app de tu PC: <b>Ajustes → Usar desde el celular</b> y activa «Permitir que mi celular use esta PC».</li>
-        <li>Escanea el código «En casa» con la cámara del celular (mismo Wi-Fi) o «Fuera de casa».</li>
-        <li>Se abre esta app conectada a tu PC. Agrégala a la pantalla de inicio desde el menú del navegador.</li>
+        <li>Escanea el código «En casa» (mismo Wi-Fi) o «Fuera de casa».</li>
       </ol>
+      <div id="pc-connect" class="hidden">
+        <button class="primary small-btn" id="btn-scan">Escanear el código de mi PC</button>
+        <div class="field">O pega el enlace («Copiar enlace» en la PC)</div>
+        <input type="text" id="in-link" placeholder="http://192.168.…:47240/?t=…" autocapitalize="off" autocorrect="off">
+        <button class="ghost" id="btn-link">Conectar</button>
+      </div>
     </div>
 
     <div id="pc-edits" class="hidden">
       <div class="row-between"><h2>Mis edits en la PC</h2><button class="link" id="refresh-edits">Actualizar</button></div>
       <div class="grid" id="edits-grid"></div>
     </div>
+    <a class="ghost btn hidden" id="apk-link" href="https://thepedro0515.github.io/anime-edit-ai/app/AnimeEditAI.apk">Descargar la app para Android (APK)</a>
     <p class="install small hidden" id="install-tip"></p>
   </section>
 

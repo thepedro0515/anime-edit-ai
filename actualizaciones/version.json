@@ -1,7 +1,7 @@
 {
- "version": "3.19.0",
- "notas": "Anime Edit AI en tu celular (3.19):\n• App para Android y iPhone: ábrela desde el navegador y agrégala a la pantalla de inicio.\n• «Con mi PC»: eliges canción, clips y modo en el celular; tu PC hace el edit con toda la IA y el video vuelve al celular para compartirlo en TikTok. Actívalo en Ajustes → Usar desde el celular y escanea el código.\n• «En este teléfono»: edita sin la PC (cortes al ritmo, drop, efectos y transiciones de cada modo).\n• Fuera de casa: opción de túnel seguro para usar tu PC desde cualquier red.",
- "url": "https://thepedro0515.github.io/anime-edit-ai/actualizaciones/aea-3.19.0.zip",
- "sha256": "d80f80abfbc3e6eda9502a0e7a19423b4210447129fea4527a33e95ded2390b9",
- "tamano": 1387990
+ "version": "3.19.1",
+ "notas": "3.19.1 — app de Android:\n• Ya hay app de Android (APK) que no necesita navegador: se descarga desde la página de Anime Edit AI.\n• La app se conecta a esta PC escaneando el código de Ajustes → Usar desde el celular.",
+ "url": "https://thepedro0515.github.io/anime-edit-ai/actualizaciones/aea-3.19.1.zip",
+ "sha256": "d62ad63002bdbe403d22527c2de2b32bb4e78f388b99674eb13633a6e9fa20e7",
+ "tamano": 1389880
 }

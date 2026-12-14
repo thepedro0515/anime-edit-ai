@@ -100,3 +100,5 @@ body.mode-local .pc-only, body.mode-pc .local-only { display: none; }
   border: 1px solid var(--bd); border-radius: 14px; padding: 11px 16px; font-size: 14px; transition: .25s; max-width: 90vw; z-index: 9; }
 #toast.on { transform: translateX(-50%); }
 .install { margin-top: 18px; text-align: center; }
+.primary.small-btn { font-size: 18px; padding: 14px; margin-top: 12px; }
+body.app .install { display: none !important; }
