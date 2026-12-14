@@ -1,7 +1,7 @@
 {
- "version": "3.19.1",
- "notas": "3.19.1 — app de Android:\n• Ya hay app de Android (APK) que no necesita navegador: se descarga desde la página de Anime Edit AI.\n• La app se conecta a esta PC escaneando el código de Ajustes → Usar desde el celular.",
- "url": "https://thepedro0515.github.io/anime-edit-ai/actualizaciones/aea-3.19.1.zip",
- "sha256": "d62ad63002bdbe403d22527c2de2b32bb4e78f388b99674eb13633a6e9fa20e7",
- "tamano": 1389880
+ "version": "3.19.2",
+ "notas": "3.19.2 — menos espera:\n• Ejemplos de los modos mucho más rápidos: usan un camino liviano (sin las revisiones pesadas de la IA) y reutilizan el análisis de la canción entre modos.\n• Vista previa del editor por partes: al cambiar algo solo se rehace el tramo que cambió; si no cambiaste nada, sale al instante.\n• Arreglado: la detección de logos no se guardaba y se repetía en cada render (ahora todos los renders son más rápidos).",
+ "url": "https://thepedro0515.github.io/anime-edit-ai/actualizaciones/aea-3.19.2.zip",
+ "sha256": "1a24797ed2e1703427400f22f247fd765558b664f91676206c7ffc83354a4185",
+ "tamano": 1448235
 }
