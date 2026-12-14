@@ -1,7 +1,7 @@
 {
- "version": "3.22.3",
- "notas": "3.22.3: lo que hizo «Editar hablando» queda escrito debajo de la barra hasta la próxima orden.",
- "url": "https://thepedro0515.github.io/anime-edit-ai/actualizaciones/aea-3.22.3.zip",
- "sha256": "07d4924d54deed2b6044ad97416efc3bb9d21366f84de0bf486eb3c7e5eae725",
- "tamano": 1810760
+ "version": "3.23.0",
+ "notas": "3.23.0: intros más inteligentes. La IA toma cuadros de TUS clips como referencia y compara cada escena candidata lado a lado para no confundir personajes con el mismo nombre; usa el anime para filtrar videos de otros animes; busca transformaciones, peleas y momentos épicos, y entre las escenas confirmadas elige la más épica. Si no encuentra una escena segura del personaje, prefiere no poner intro.",
+ "url": "https://thepedro0515.github.io/anime-edit-ai/actualizaciones/aea-3.23.0.zip",
+ "sha256": "512adb8e233277a99ab9c1f5478a39f31cfb44c825307118beee3088ca4b2b22",
+ "tamano": 1822396
 }
