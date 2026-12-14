@@ -1,7 +1,7 @@
 {
- "version": "3.12.0",
- "notas": "Edits más pro: imagen más clara y pareja (sin tintes ni oscuridad), cortes con ritmo humano, transiciones y efectos solo donde importan. Usa menos gráfica, RAM y procesador (el PC se puede seguir usando mientras hace un edit).",
- "url": "https://thepedro0515.github.io/anime-edit-ai/actualizaciones/aea-3.12.0.zip",
- "sha256": "1ac0778a42fa738153c14a90c0d89741470529abc27ffd69cce2cb3a745bfff8",
- "tamano": 299289
+ "version": "3.13.0",
+ "notas": "Cuentas activadas: crea tu cuenta gratis al abrir el programa. Plan Pro de 10 USD al mes con Gumroad. Incluye las mejoras de la 3.12 (edits más pro y menos consumo).",
+ "url": "https://thepedro0515.github.io/anime-edit-ai/actualizaciones/aea-3.13.0.zip",
+ "sha256": "8c299ff7ec26e5177aeea3f1e82a8fc030a96666f4f2e4b74ef32664c4a11c8e",
+ "tamano": 299723
 }
