@@ -1,7 +1,7 @@
 {
- "version": "3.22.0",
- "notas": "3.22.0: Editar hablando (escribe o di en voz alta qué cambiar y la IA lo hace en el editor) y Radar de tendencias (cada día revisa qué sonidos pegan en los edits de anime y te deja hacer tu edit con uno en un toque).",
- "url": "https://thepedro0515.github.io/anime-edit-ai/actualizaciones/aea-3.22.0.zip",
- "sha256": "007017f6176e57c23c12379d955bb227cd24e84850775425be569a9a723edbf5",
- "tamano": 1804355
+ "version": "3.22.1",
+ "notas": "3.22.1: el radar de tendencias revisa en 30 segundos (antes varios minutos) y ya no falla al terminar; «Editar hablando» entiende órdenes de ánimo («más triste», «más oscuro», «que se sienta lento») sin esperar a la IA, y cuando la usa no tarda más de un minuto.",
+ "url": "https://thepedro0515.github.io/anime-edit-ai/actualizaciones/aea-3.22.1.zip",
+ "sha256": "e747c471099026fb78cebd72f984fdbea897a74729b9e54fccb01eb12c647c0c",
+ "tamano": 1807484
 }
