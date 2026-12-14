@@ -1,7 +1,7 @@
 {
- "version": "3.23.0",
- "notas": "3.23.0: intros más inteligentes. La IA toma cuadros de TUS clips como referencia y compara cada escena candidata lado a lado para no confundir personajes con el mismo nombre; usa el anime para filtrar videos de otros animes; busca transformaciones, peleas y momentos épicos, y entre las escenas confirmadas elige la más épica. Si no encuentra una escena segura del personaje, prefiere no poner intro.",
- "url": "https://thepedro0515.github.io/anime-edit-ai/actualizaciones/aea-3.23.0.zip",
- "sha256": "512adb8e233277a99ab9c1f5478a39f31cfb44c825307118beee3088ca4b2b22",
- "tamano": 1822396
+ "version": "3.23.1",
+ "notas": "3.23.1: intros con personajes de nombre corto (como «D»): ya no acepta cualquier video del anime ni de otro anime con la misma letra.",
+ "url": "https://thepedro0515.github.io/anime-edit-ai/actualizaciones/aea-3.23.1.zip",
+ "sha256": "616095022cca00757aa44fe6a62af1658e6f5cded96f7d16932629797d94138f",
+ "tamano": 1822752
 }
