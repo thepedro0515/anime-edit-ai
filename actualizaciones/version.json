@@ -1,7 +1,7 @@
 {
- "version": "3.19.3",
- "notas": "3.19.3 — editor sin esperas:\n• La vista previa se prepara sola en segundo plano apenas haces un cambio (sin avisos ni porcentajes).\n• Si le das a reproducir antes de que termine, se reproduce al instante y cambia sola a la versión nueva en el mismo punto.\n• Primero prepara la parte donde está el cursor de reproducción y nunca tira lo que ya hizo.",
- "url": "https://thepedro0515.github.io/anime-edit-ai/actualizaciones/aea-3.19.3.zip",
- "sha256": "e25e5f9284c1e44bf2ea92e1c9e406b1b93d03d925354d8b701ebc7dc8c7350c",
- "tamano": 1453006
+ "version": "3.20.0",
+ "notas": "3.20 — la IA edita más como tú:\n• Tu ojo: aprende qué escenas eliges (las que cambias en el editor, tus 👍/👎 y lo que mejor funciona en TikTok) y las prefiere en los edits nuevos.\n• Cámara que sigue al personaje: paneo suave hacia él y los zooms de los golpes van hacia su cara.\n• Twixtor: en los golpes llega rápido, el impacto pasa en cámara súper lenta justo en el beat y sale acelerando. También como velocidad en el editor.",
+ "url": "https://thepedro0515.github.io/anime-edit-ai/actualizaciones/aea-3.20.0.zip",
+ "sha256": "00d6ddca0f8ae87f8ff9ae789d962766437cdf84ea8ceb175c85de013c677812",
+ "tamano": 1742189
 }
