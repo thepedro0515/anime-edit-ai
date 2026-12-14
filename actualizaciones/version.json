@@ -1,7 +1,7 @@
 {
- "version": "3.13.0",
- "notas": "Cuentas activadas: crea tu cuenta gratis al abrir el programa. Plan Pro de 10 USD al mes con Gumroad. Incluye las mejoras de la 3.12 (edits más pro y menos consumo).",
- "url": "https://thepedro0515.github.io/anime-edit-ai/actualizaciones/aea-3.13.0.zip",
- "sha256": "8c299ff7ec26e5177aeea3f1e82a8fc030a96666f4f2e4b74ef32664c4a11c8e",
- "tamano": 299723
+ "version": "3.14.0",
+ "notas": "Editor más pro: cada tipo de edit tiene su propio cerebro (instrucciones de editor profesional y reglas de ritmo, transiciones y efectos). Nuevo tipo Heat bop. La IA primero arma el concepto (gancho, arco, jugada clave) y después elige las escenas. Extensión de Chrome para aprender edits de TikTok (Ajustes).",
+ "url": "https://thepedro0515.github.io/anime-edit-ai/actualizaciones/aea-3.14.0.zip",
+ "sha256": "6400e0f71e82a5077ca3cf5062ceeda3ec8d663edf18240064eb8344a8611d8f",
+ "tamano": 419942
 }
