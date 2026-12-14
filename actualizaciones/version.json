@@ -1,7 +1,7 @@
 {
- "version": "3.15.0",
- "notas": "Escenas que cuentan la letra: la IA escucha la canción y busca escenas que muestren lo que se canta. Tres versiones de cada edit: un crítico las califica y se queda con la mejor. Nuevas transiciones con la silueta del personaje (Silueta y El personaje atraviesa).",
- "url": "https://thepedro0515.github.io/anime-edit-ai/actualizaciones/aea-3.15.0.zip",
- "sha256": "23ef052c4d19cc5f32daf497b5a18a0e42a1a0f8dbe3e005da292735342a1355",
- "tamano": 468892
+ "version": "3.16.0",
+ "notas": "Editor más pro (3.16):\n• Cortes que respiran con la voz: en las partes tranquilas corta justo cuando empieza cada frase cantada.\n• Sincronía al cuadro: el golpe, giro o destello de la escena cae exacto en el bombo.\n• Aprende de ti: si en el editor quitas o agregas efectos o cambias el ritmo, los próximos edits se ajustan a tu gusto.",
+ "url": "https://thepedro0515.github.io/anime-edit-ai/actualizaciones/aea-3.16.0.zip",
+ "sha256": "c39c7f8c13c13fbb48c7f50fe52087267fc8a714729e3357ece1284ed69b9ca6",
+ "tamano": 612012
 }
