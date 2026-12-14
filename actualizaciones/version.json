@@ -1,7 +1,7 @@
 {
- "version": "3.21.0",
- "notas": "3.21 — edits que suenan y cuentan algo:\n• Sonido de la acción: los golpes, espadazos y explosiones del propio anime suenan justo cuando se ven (respetando la cámara lenta y el Twixtor).\n• Mini historia: además de la frase antes del drop, una frase al inicio y otra al final con la voz original del personaje; subtítulos en español si tienes Claude o la IA local.",
- "url": "https://thepedro0515.github.io/anime-edit-ai/actualizaciones/aea-3.21.0.zip",
- "sha256": "cadd4122404d60a3b5d09e7616c5f703ef8f8a2d796b6d21a94bedd4964635f5",
- "tamano": 1757211
+ "version": "3.22.0",
+ "notas": "3.22.0: Editar hablando (escribe o di en voz alta qué cambiar y la IA lo hace en el editor) y Radar de tendencias (cada día revisa qué sonidos pegan en los edits de anime y te deja hacer tu edit con uno en un toque).",
+ "url": "https://thepedro0515.github.io/anime-edit-ai/actualizaciones/aea-3.22.0.zip",
+ "sha256": "007017f6176e57c23c12379d955bb227cd24e84850775425be569a9a723edbf5",
+ "tamano": 1804355
 }
