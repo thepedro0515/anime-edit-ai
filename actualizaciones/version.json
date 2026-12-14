@@ -1,7 +1,7 @@
 {
- "version": "3.14.0",
- "notas": "Editor más pro: cada tipo de edit tiene su propio cerebro (instrucciones de editor profesional y reglas de ritmo, transiciones y efectos). Nuevo tipo Heat bop. La IA primero arma el concepto (gancho, arco, jugada clave) y después elige las escenas. Extensión de Chrome para aprender edits de TikTok (Ajustes).",
- "url": "https://thepedro0515.github.io/anime-edit-ai/actualizaciones/aea-3.14.0.zip",
- "sha256": "6400e0f71e82a5077ca3cf5062ceeda3ec8d663edf18240064eb8344a8611d8f",
- "tamano": 419942
+ "version": "3.15.0",
+ "notas": "Escenas que cuentan la letra: la IA escucha la canción y busca escenas que muestren lo que se canta. Tres versiones de cada edit: un crítico las califica y se queda con la mejor. Nuevas transiciones con la silueta del personaje (Silueta y El personaje atraviesa).",
+ "url": "https://thepedro0515.github.io/anime-edit-ai/actualizaciones/aea-3.15.0.zip",
+ "sha256": "23ef052c4d19cc5f32daf497b5a18a0e42a1a0f8dbe3e005da292735342a1355",
+ "tamano": 468892
 }
