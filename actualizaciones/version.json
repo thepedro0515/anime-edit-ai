@@ -1,7 +1,7 @@
 {
- "version": "3.22.1",
- "notas": "3.22.1: el radar de tendencias revisa en 30 segundos (antes varios minutos) y ya no falla al terminar; «Editar hablando» entiende órdenes de ánimo («más triste», «más oscuro», «que se sienta lento») sin esperar a la IA, y cuando la usa no tarda más de un minuto.",
- "url": "https://thepedro0515.github.io/anime-edit-ai/actualizaciones/aea-3.22.1.zip",
- "sha256": "e747c471099026fb78cebd72f984fdbea897a74729b9e54fccb01eb12c647c0c",
- "tamano": 1807484
+ "version": "3.22.2",
+ "notas": "3.22.2: el radar baja solo el audio de la tendencia y, si ese video no se puede, busca la canción; la IA local nombra mejor las canciones.",
+ "url": "https://thepedro0515.github.io/anime-edit-ai/actualizaciones/aea-3.22.2.zip",
+ "sha256": "6c038659ec21703f64e809243e2f8b905c34d6421497f96b953a1d0f94480d3f",
+ "tamano": 1810173
 }
