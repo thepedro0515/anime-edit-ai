@@ -1,7 +1,7 @@
 {
- "version": "3.33.3",
- "notas": "3.33.3: la extensión de Chrome se actualiza sola; aviso si no responde al subir",
- "url": "https://thepedro0515.github.io/anime-edit-ai/actualizaciones/aea-3.33.3.zip",
- "sha256": "0128547dd17d1ff364d585f81b4d6ad3d1ab016196522f0ae0f8c72858f8c4f9",
- "tamano": 2043643
+ "version": "3.33.4",
+ "notas": "3.33.4: la descripción se pega sin trabar TikTok Studio; botón para copiarla",
+ "url": "https://thepedro0515.github.io/anime-edit-ai/actualizaciones/aea-3.33.4.zip",
+ "sha256": "b31b17b63b1414e1cf03694436b8516cc91717db3a9c5ab34dc8013e4cf5db54",
+ "tamano": 2044864
 }
