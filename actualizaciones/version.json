@@ -1,7 +1,7 @@
 {
- "version": "3.28.0",
- "notas": "3.28.0: Parte viral (en «Empieza en»: la IA busca videos de TikTok / Shorts que usan la canción, compara su audio con la canción —también versiones aceleradas o lentas— y arranca el edit en el pedazo que usa la gente; en campañas se pone solo) y Varios edits (3 a 5 edits distintos de una vez con la misma canción: otro modo, otras escenas y otro gancho en cada uno).",
- "url": "https://thepedro0515.github.io/anime-edit-ai/actualizaciones/aea-3.28.0.zip",
- "sha256": "8206a09104496c3342dbc46c8390ff538f5297b066994c2c0a3c7a6e19189a5c",
- "tamano": 1940774
+ "version": "3.29.0",
+ "notas": "3.29.0: la extensión (1.2.0) abre cada campaña de Clipster y la IA lee sus reglas, largo, hashtags y el sonido oficial; Revisor de campaña (al terminar revisa el edit contra las reglas: largo, que la canción suene desde el inicio, formato, marcas de agua, hashtags y lo que hay que hacer a mano); y con «Varios edits» te dice cuál subir primero según el crítico de la IA.",
+ "url": "https://thepedro0515.github.io/anime-edit-ai/actualizaciones/aea-3.29.0.zip",
+ "sha256": "0abc1ccec3b668cc564503c9071b1c34799553cfb70375233166b20baebf75b9",
+ "tamano": 1956887
 }
