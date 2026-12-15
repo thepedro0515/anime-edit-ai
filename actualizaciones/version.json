@@ -1,7 +1,7 @@
 {
- "version": "3.30.0",
- "notas": "3.30.0: Clips con IA (en Crear con IA, junto a tus clips: la IA escucha la canción, sugiere 3 personajes que pegan con ella —teniendo en cuenta los que ya editas— y baja escenas limpias del que elijas, para hacer edits de campañas sin tener clips a mano).",
- "url": "https://thepedro0515.github.io/anime-edit-ai/actualizaciones/aea-3.30.0.zip",
- "sha256": "b21c6c88e2191d1ca78ca2b2653861b210846ea7738f9af4d14857b424cd1938",
- "tamano": 1973978
+ "version": "3.31.0",
+ "notas": "3.31.0: Zoom a los ojos (en los golpes más fuertes la cámara entra rápido a los ojos del personaje, aguanta y vuelve; solo donde la cara se ve en el recorte real, si no es un golpe al centro) y Partículas con profundidad (chispas, brasas, energía, polvo, lluvia o ceniza según el modo, que pasan por detrás y por delante del personaje y siguen fluyendo entre cortes).",
+ "url": "https://thepedro0515.github.io/anime-edit-ai/actualizaciones/aea-3.31.0.zip",
+ "sha256": "ef60eb8408b05e1e9cd895adf953624f191a985b73e6cdd905f6e685640ee769",
+ "tamano": 2000164
 }
