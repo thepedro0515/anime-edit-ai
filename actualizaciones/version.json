@@ -1,7 +1,7 @@
 {
- "version": "3.24.0",
- "notas": "3.24.0: Golpe exacto en el beat (la IA encuentra todos los impactos de cada escena —golpes, destellos, espadazos, por imagen y por sonido— y los hace caer en los golpes de la música, al cuadro) y Gancho del primer segundo (el edit abre con la escena que más frena el scroll, elegida por la IA de visión, sin fundido desde negro).",
- "url": "https://thepedro0515.github.io/anime-edit-ai/actualizaciones/aea-3.24.0.zip",
- "sha256": "1a333ec594b2a13df4a9741cab18f71a581118654b4ff12eea490a3cb69b758e",
- "tamano": 1841588
+ "version": "3.25.0",
+ "notas": "3.25.0: Sin escenas repetidas entre edits (la IA recuerda qué escenas usaste en tus últimos edits y elige otras) y Copiar el color de un edit (en Crear con IA pega el link de un edit o elige un video o imagen: tu edit toma ese mismo color).",
+ "url": "https://thepedro0515.github.io/anime-edit-ai/actualizaciones/aea-3.25.0.zip",
+ "sha256": "257ffef2150617b20c7544a9d6a9d85633d26572813f6e7c7ec7aa0cf99281e8",
+ "tamano": 1860611
 }
