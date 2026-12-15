@@ -1,7 +1,7 @@
 {
- "version": "3.27.0",
- "notas": "3.27.0: Marca de agua de tu canal (tu @ o un logo, en todo el edit, al inicio, en el drop, al final o en un segundo exacto). Campañas de Clipster / Content Rewards: la extensión de Chrome lee las campañas con tu sesión (y sola cada 3 horas), la IA elige una de música, baja la canción y te avisa para que le pases los clips; en las de logo pone el logo como marca de agua. El gancho evita escenas con subtítulos pegados.",
- "url": "https://thepedro0515.github.io/anime-edit-ai/actualizaciones/aea-3.27.0.zip",
- "sha256": "118449c3c6f4a8c83e35dc4c28551b88780fb4d2a6be20d45f6a238030efc330",
- "tamano": 1913734
+ "version": "3.27.1",
+ "notas": "3.27.1: arreglado el panel «Ajustes del edit» en Crear con IA (un recuadro vacío tapaba las opciones de música y video).",
+ "url": "https://thepedro0515.github.io/anime-edit-ai/actualizaciones/aea-3.27.1.zip",
+ "sha256": "a65028269446b1b288b09213ce2c4c3f07eff3ec92c51a6ada5dcc6696789e7a",
+ "tamano": 1913601
 }
