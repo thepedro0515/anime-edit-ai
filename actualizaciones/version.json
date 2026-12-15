@@ -1,7 +1,7 @@
 {
- "version": "3.27.3",
- "notas": "3.27.3: las campañas de Clipster se leen directo de la página (todas, con pago y presupuesto restante), «Ver todas» para elegir cualquiera, y aviso cuando Chrome traduce la página (cambia los nombres de las canciones).",
- "url": "https://thepedro0515.github.io/anime-edit-ai/actualizaciones/aea-3.27.3.zip",
- "sha256": "adf035a23c661f7b3d9d1665f1a1abf2d43ff4128ab3ab4c06fbda663dbef211",
- "tamano": 1924110
+ "version": "3.27.4",
+ "notas": "3.27.4: «▶ Escuchar» en cada campaña de música (en Inicio y en «Ver todas»): baja la canción y la reproduce en el programa para que elijas antes de hacer el edit.",
+ "url": "https://thepedro0515.github.io/anime-edit-ai/actualizaciones/aea-3.27.4.zip",
+ "sha256": "16eb966182b5d4d1830aed5b4535cdff3ee1fd95212d9187b451235014b4114d",
+ "tamano": 1927889
 }
