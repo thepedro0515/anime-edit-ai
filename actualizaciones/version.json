@@ -1,7 +1,7 @@
 {
- "version": "3.33.7",
- "notas": "3.33.7: espera a que termine la carga, agrega el sonido con el + y baja el volumen desde la línea de tiempo; nunca toca Cancelar",
- "url": "https://thepedro0515.github.io/anime-edit-ai/actualizaciones/aea-3.33.7.zip",
- "sha256": "82c25dca782924036ece3e7c55b7431df6d6e44783d4e90e20732f7ba268bf61",
- "tamano": 2053708
+ "version": "3.33.8",
+ "notas": "3.33.8: siempre se oye el audio del edit; el sonido de TikTok (también el de la campaña) queda enlazado en 0",
+ "url": "https://thepedro0515.github.io/anime-edit-ai/actualizaciones/aea-3.33.8.zip",
+ "sha256": "b5e4c43dc27fe7dae9be2abbc01fd2bbeae62df6779d377d7a78650ce9a36401",
+ "tamano": 2053726
 }
