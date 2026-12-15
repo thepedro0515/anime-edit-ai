@@ -1,7 +1,7 @@
 {
- "version": "3.33.1",
- "notas": "3.33.1: todos los errores se muestran en español y dicen qué hacer",
- "url": "https://thepedro0515.github.io/anime-edit-ai/actualizaciones/aea-3.33.1.zip",
- "sha256": "384debb0670c401ce1bee4c8e960b62b9ec412a730341298b394b3792364d5d2",
- "tamano": 2037217
+ "version": "3.33.2",
+ "notas": "3.33.2: «Listo para publicar» abre al instante (texto base enseguida, IA y portada en paralelo y guardados)",
+ "url": "https://thepedro0515.github.io/anime-edit-ai/actualizaciones/aea-3.33.2.zip",
+ "sha256": "3bc1407936bed74bb07a207c8c74ee43fc5ac65a7243ba67482a8ad0f30e019a",
+ "tamano": 2041350
 }
