@@ -1,7 +1,7 @@
 {
- "version": "3.33.8",
- "notas": "3.33.8: siempre se oye el audio del edit; el sonido de TikTok (también el de la campaña) queda enlazado en 0",
- "url": "https://thepedro0515.github.io/anime-edit-ai/actualizaciones/aea-3.33.8.zip",
- "sha256": "b5e4c43dc27fe7dae9be2abbc01fd2bbeae62df6779d377d7a78650ce9a36401",
- "tamano": 2053726
+ "version": "3.33.9",
+ "notas": "3.33.9: canciones de campañas verificadas (título y artista), suenan al instante, «No es esta canción», Clipster ya no se traduce",
+ "url": "https://thepedro0515.github.io/anime-edit-ai/actualizaciones/aea-3.33.9.zip",
+ "sha256": "79a8e97f39103c45fb0583de9f7cc7c1af90a5601918c0684c867a4c06a57dbc",
+ "tamano": 2070346
 }
