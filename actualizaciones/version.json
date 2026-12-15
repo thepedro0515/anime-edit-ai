@@ -1,7 +1,7 @@
 {
- "version": "3.27.2",
- "notas": "3.27.2: campañas más confiables: las páginas recibidas se guardan y se leen aunque el programa se reinicie, la tarjeta «Campañas» muestra lo que está haciendo la IA, y la extensión ya no confunde tu página de actividad con una campaña.",
- "url": "https://thepedro0515.github.io/anime-edit-ai/actualizaciones/aea-3.27.2.zip",
- "sha256": "8262a68eb20e9f2213086087786fe092ed0c131f7bb27896d7589783d48b5c2c",
- "tamano": 1916708
+ "version": "3.27.3",
+ "notas": "3.27.3: las campañas de Clipster se leen directo de la página (todas, con pago y presupuesto restante), «Ver todas» para elegir cualquiera, y aviso cuando Chrome traduce la página (cambia los nombres de las canciones).",
+ "url": "https://thepedro0515.github.io/anime-edit-ai/actualizaciones/aea-3.27.3.zip",
+ "sha256": "adf035a23c661f7b3d9d1665f1a1abf2d43ff4128ab3ab4c06fbda663dbef211",
+ "tamano": 1924110
 }
