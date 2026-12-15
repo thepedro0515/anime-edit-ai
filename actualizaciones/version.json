@@ -1,7 +1,7 @@
 {
- "version": "3.33.2",
- "notas": "3.33.2: «Listo para publicar» abre al instante (texto base enseguida, IA y portada en paralelo y guardados)",
- "url": "https://thepedro0515.github.io/anime-edit-ai/actualizaciones/aea-3.33.2.zip",
- "sha256": "3bc1407936bed74bb07a207c8c74ee43fc5ac65a7243ba67482a8ad0f30e019a",
- "tamano": 2041350
+ "version": "3.33.3",
+ "notas": "3.33.3: la extensión de Chrome se actualiza sola; aviso si no responde al subir",
+ "url": "https://thepedro0515.github.io/anime-edit-ai/actualizaciones/aea-3.33.3.zip",
+ "sha256": "0128547dd17d1ff364d585f81b4d6ad3d1ab016196522f0ae0f8c72858f8c4f9",
+ "tamano": 2043643
 }
