@@ -1,7 +1,7 @@
 {
- "version": "3.33.4",
- "notas": "3.33.4: la descripción se pega sin trabar TikTok Studio; botón para copiarla",
- "url": "https://thepedro0515.github.io/anime-edit-ai/actualizaciones/aea-3.33.4.zip",
- "sha256": "b31b17b63b1414e1cf03694436b8516cc91717db3a9c5ab34dc8013e4cf5db54",
- "tamano": 2044864
+ "version": "3.33.5",
+ "notas": "3.33.5: la extensión busca y pone el sonido de TikTok de la canción del edit (o el oficial de la campaña)",
+ "url": "https://thepedro0515.github.io/anime-edit-ai/actualizaciones/aea-3.33.5.zip",
+ "sha256": "7169de9de413a19554cc0078d0db441fab31cd3e49e9b79f8e3921edf8edac79",
+ "tamano": 2049964
 }
