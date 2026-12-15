@@ -1,7 +1,7 @@
 {
- "version": "3.33.5",
- "notas": "3.33.5: la extensión busca y pone el sonido de TikTok de la canción del edit (o el oficial de la campaña)",
- "url": "https://thepedro0515.github.io/anime-edit-ai/actualizaciones/aea-3.33.5.zip",
- "sha256": "7169de9de413a19554cc0078d0db441fab31cd3e49e9b79f8e3921edf8edac79",
- "tamano": 2049964
+ "version": "3.33.6",
+ "notas": "3.33.6: la extensión pulsa el + del sonido en TikTok Studio y baja el volumen sola",
+ "url": "https://thepedro0515.github.io/anime-edit-ai/actualizaciones/aea-3.33.6.zip",
+ "sha256": "6aee81dc1b67653ed01906ddce55dd2d8c3359360a3202e8dc36a4a30bfe1175",
+ "tamano": 2052902
 }
