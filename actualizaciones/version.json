@@ -1,7 +1,7 @@
 {
- "version": "3.33.0",
- "notas": "3.33.0: Subir a TikTok con la extensión de Chrome (video, descripción y sonido oficial de la campaña; tú pulsas Publicar) y enlace listo para Clipster",
- "url": "https://thepedro0515.github.io/anime-edit-ai/actualizaciones/aea-3.33.0.zip",
- "sha256": "fa4eb2b62133ebf2afe5fb4bbd81e7ce49806529a594583779975bb3956ede3c",
- "tamano": 2030859
+ "version": "3.33.1",
+ "notas": "3.33.1: todos los errores se muestran en español y dicen qué hacer",
+ "url": "https://thepedro0515.github.io/anime-edit-ai/actualizaciones/aea-3.33.1.zip",
+ "sha256": "384debb0670c401ce1bee4c8e960b62b9ec412a730341298b394b3792364d5d2",
+ "tamano": 2037217
 }
