@@ -1,7 +1,7 @@
 {
- "version": "3.26.0",
- "notas": "3.26.0: Modo Tendencia de la semana (en el radar de Inicio: la IA estudia los edits de anime más vistos de la semana y crea un modo que edita igual; se puede actualizar cuando salen tendencias nuevas). Mensajes de color más claros.",
- "url": "https://thepedro0515.github.io/anime-edit-ai/actualizaciones/aea-3.26.0.zip",
- "sha256": "c6520c59830f2ccb61ae0fd09d8320df53f4c83d39c46272c8b8110283fa48ad",
- "tamano": 1864011
+ "version": "3.27.0",
+ "notas": "3.27.0: Marca de agua de tu canal (tu @ o un logo, en todo el edit, al inicio, en el drop, al final o en un segundo exacto). Campañas de Clipster / Content Rewards: la extensión de Chrome lee las campañas con tu sesión (y sola cada 3 horas), la IA elige una de música, baja la canción y te avisa para que le pases los clips; en las de logo pone el logo como marca de agua. El gancho evita escenas con subtítulos pegados.",
+ "url": "https://thepedro0515.github.io/anime-edit-ai/actualizaciones/aea-3.27.0.zip",
+ "sha256": "118449c3c6f4a8c83e35dc4c28551b88780fb4d2a6be20d45f6a238030efc330",
+ "tamano": 1913734
 }
