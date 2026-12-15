@@ -1,7 +1,7 @@
 {
- "version": "3.34.0",
- "notas": "3.34.0: el caché se limpia solo (tope 6 GB), canciones de campañas nunca de más de 10 min, sin archivos intermedios",
- "url": "https://thepedro0515.github.io/anime-edit-ai/actualizaciones/aea-3.34.0.zip",
- "sha256": "5693a998f501a36a440e1467b85fcc985401b8f638f0d2710fa49e57477d8953",
- "tamano": 2080133
+ "version": "3.34.1",
+ "notas": "3.34.1: en «Ver todas» las canciones se preparan de antemano y la seleccionada queda lista para sonar",
+ "url": "https://thepedro0515.github.io/anime-edit-ai/actualizaciones/aea-3.34.1.zip",
+ "sha256": "a83e594ea16ecc1e57b31b2023f5f6510cc607a4512fdf86e24a6e6d47e61b14",
+ "tamano": 2082291
 }
