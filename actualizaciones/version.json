@@ -1,7 +1,7 @@
 {
- "version": "3.27.1",
- "notas": "3.27.1: arreglado el panel «Ajustes del edit» en Crear con IA (un recuadro vacío tapaba las opciones de música y video).",
- "url": "https://thepedro0515.github.io/anime-edit-ai/actualizaciones/aea-3.27.1.zip",
- "sha256": "a65028269446b1b288b09213ce2c4c3f07eff3ec92c51a6ada5dcc6696789e7a",
- "tamano": 1913601
+ "version": "3.27.2",
+ "notas": "3.27.2: campañas más confiables: las páginas recibidas se guardan y se leen aunque el programa se reinicie, la tarjeta «Campañas» muestra lo que está haciendo la IA, y la extensión ya no confunde tu página de actividad con una campaña.",
+ "url": "https://thepedro0515.github.io/anime-edit-ai/actualizaciones/aea-3.27.2.zip",
+ "sha256": "8262a68eb20e9f2213086087786fe092ed0c131f7bb27896d7589783d48b5c2c",
+ "tamano": 1916708
 }
