@@ -1,7 +1,7 @@
 {
- "version": "3.25.0",
- "notas": "3.25.0: Sin escenas repetidas entre edits (la IA recuerda qué escenas usaste en tus últimos edits y elige otras) y Copiar el color de un edit (en Crear con IA pega el link de un edit o elige un video o imagen: tu edit toma ese mismo color).",
- "url": "https://thepedro0515.github.io/anime-edit-ai/actualizaciones/aea-3.25.0.zip",
- "sha256": "257ffef2150617b20c7544a9d6a9d85633d26572813f6e7c7ec7aa0cf99281e8",
- "tamano": 1860611
+ "version": "3.26.0",
+ "notas": "3.26.0: Modo Tendencia de la semana (en el radar de Inicio: la IA estudia los edits de anime más vistos de la semana y crea un modo que edita igual; se puede actualizar cuando salen tendencias nuevas). Mensajes de color más claros.",
+ "url": "https://thepedro0515.github.io/anime-edit-ai/actualizaciones/aea-3.26.0.zip",
+ "sha256": "c6520c59830f2ccb61ae0fd09d8320df53f4c83d39c46272c8b8110283fa48ad",
+ "tamano": 1864011
 }
