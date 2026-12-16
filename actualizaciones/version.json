@@ -1,7 +1,7 @@
 {
- "version": "3.34.1",
- "notas": "3.34.1: en «Ver todas» las canciones se preparan de antemano y la seleccionada queda lista para sonar",
- "url": "https://thepedro0515.github.io/anime-edit-ai/actualizaciones/aea-3.34.1.zip",
- "sha256": "a83e594ea16ecc1e57b31b2023f5f6510cc607a4512fdf86e24a6e6d47e61b14",
- "tamano": 2082291
+ "version": "3.35.0",
+ "notas": "3.35.0: campañas en un clic: la IA elige el personaje que mejor le queda a la canción, baja sus clips, le pone intro y crea el edit",
+ "url": "https://thepedro0515.github.io/anime-edit-ai/actualizaciones/aea-3.35.0.zip",
+ "sha256": "8ed75dcadb1d379e73678010508d995b4791e18e2b1a257fb5816a827712899e",
+ "tamano": 2085805
 }
