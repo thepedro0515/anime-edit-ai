@@ -1,7 +1,7 @@
 {
- "version": "3.39.1",
- "notas": "3.39.1: personajes variados aunque la IA no responda, no repite los recientes y avisa por qué la IA no eligió",
- "url": "https://thepedro0515.github.io/anime-edit-ai/actualizaciones/aea-3.39.1.zip",
- "sha256": "e12bad793bdec34948103cc0a9d916e97f2df0b1ee8ab375910a70676e33f064",
- "tamano": 2171803
+ "version": "3.40.0",
+ "notas": "3.40.0: elige dónde guardar todo (programa, IA local Ollama, modelos y caché) y muévelo a otro disco",
+ "url": "https://thepedro0515.github.io/anime-edit-ai/actualizaciones/aea-3.40.0.zip",
+ "sha256": "0cb6b1ae5cdd6185e80e00b8705a1c88113e614d9bf84e732c73c0918c938c8e",
+ "tamano": 2204655
 }
