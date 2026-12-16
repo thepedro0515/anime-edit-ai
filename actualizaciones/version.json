@@ -1,7 +1,7 @@
 {
- "version": "3.35.6",
- "notas": "3.35.6: la extensión baja la lista de Sonidos hasta encontrar la canción exacta (título y artista)",
- "url": "https://thepedro0515.github.io/anime-edit-ai/actualizaciones/aea-3.35.6.zip",
- "sha256": "366135b3b301be6df7e4d956129c5ec6dcb2a32e752abec918ab3b9764871b9e",
- "tamano": 2092045
+ "version": "3.36.0",
+ "notas": "3.36.0: Piloto automático de campañas (Pro): elige campañas, hace los edits con personaje, clips e intro, los deja listos para subir, sigue vistas y ganancias y aprende de lo que te funciona",
+ "url": "https://thepedro0515.github.io/anime-edit-ai/actualizaciones/aea-3.36.0.zip",
+ "sha256": "d7c67e576eba929b3fd085b99d24425d9ab9f2607ae05d4194e085248371ad23",
+ "tamano": 2135195
 }
