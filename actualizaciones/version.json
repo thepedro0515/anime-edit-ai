@@ -1,7 +1,7 @@
 {
- "version": "3.36.0",
- "notas": "3.36.0: Piloto automático de campañas (Pro): elige campañas, hace los edits con personaje, clips e intro, los deja listos para subir, sigue vistas y ganancias y aprende de lo que te funciona",
- "url": "https://thepedro0515.github.io/anime-edit-ai/actualizaciones/aea-3.36.0.zip",
- "sha256": "d7c67e576eba929b3fd085b99d24425d9ab9f2607ae05d4194e085248371ad23",
- "tamano": 2135195
+ "version": "3.37.0",
+ "notas": "3.37.0: el piloto publica solo (programado a tu mejor hora) en tu cuenta principal, solo si el sonido exacto, el volumen, la descripción, el copyright y la cuenta están verificados",
+ "url": "https://thepedro0515.github.io/anime-edit-ai/actualizaciones/aea-3.37.0.zip",
+ "sha256": "2d925bec8579b05553f95a50d91095bc99e477264f68495b750e0e2cfb5a18a9",
+ "tamano": 2144465
 }
