@@ -1,7 +1,7 @@
 {
- "version": "3.37.0",
- "notas": "3.37.0: el piloto publica solo (programado a tu mejor hora) en tu cuenta principal, solo si el sonido exacto, el volumen, la descripción, el copyright y la cuenta están verificados",
- "url": "https://thepedro0515.github.io/anime-edit-ai/actualizaciones/aea-3.37.0.zip",
- "sha256": "2d925bec8579b05553f95a50d91095bc99e477264f68495b750e0e2cfb5a18a9",
- "tamano": 2144465
+ "version": "3.38.0",
+ "notas": "3.38.0: clips e intros en la máxima calidad (hasta 4K), sin franjas negras, sin cámara lenta sin querer; transiciones pesadas apagadas y botón para quitarlas todas",
+ "url": "https://thepedro0515.github.io/anime-edit-ai/actualizaciones/aea-3.38.0.zip",
+ "sha256": "d80acbba61cbf5608f02fc967f0483dbd5b92700fb427d04cdae3540b4ab2a18",
+ "tamano": 2155402
 }
