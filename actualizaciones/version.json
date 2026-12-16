@@ -1,7 +1,7 @@
 {
- "version": "3.35.1",
- "notas": "3.35.1: la extensión detecta bien cuándo terminó de subir el video y sigue con el sonido",
- "url": "https://thepedro0515.github.io/anime-edit-ai/actualizaciones/aea-3.35.1.zip",
- "sha256": "e765fd4d99758e5bc522289f7145309a927c04b267f6c22baf889202d6cb9425",
- "tamano": 2086288
+ "version": "3.35.2",
+ "notas": "3.35.2: la extensión abre bien el editor de Sonidos de TikTok (clic normal, espera más con videos grandes)",
+ "url": "https://thepedro0515.github.io/anime-edit-ai/actualizaciones/aea-3.35.2.zip",
+ "sha256": "bbfd32c8660d9bd23a3aa7fb080994f12cac66b12f93b1846e6c57562a575e87",
+ "tamano": 2086717
 }
