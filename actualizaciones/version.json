@@ -1,7 +1,7 @@
 {
- "version": "3.35.2",
- "notas": "3.35.2: la extensión abre bien el editor de Sonidos de TikTok (clic normal, espera más con videos grandes)",
- "url": "https://thepedro0515.github.io/anime-edit-ai/actualizaciones/aea-3.35.2.zip",
- "sha256": "bbfd32c8660d9bd23a3aa7fb080994f12cac66b12f93b1846e6c57562a575e87",
- "tamano": 2086717
+ "version": "3.35.3",
+ "notas": "3.35.3: la extensión encuentra los resultados de Sonidos en TikTok Studio (estaban fuera de la caja del buscador)",
+ "url": "https://thepedro0515.github.io/anime-edit-ai/actualizaciones/aea-3.35.3.zip",
+ "sha256": "5cf9365bb0e7f6089b1e45211106beb439a4687b1e7ddbb40ea64481ed6b72c3",
+ "tamano": 2087376
 }
