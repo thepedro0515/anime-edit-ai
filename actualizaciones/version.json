@@ -1,7 +1,7 @@
 {
- "version": "3.35.5",
- "notas": "3.35.5: subida probada en TikTok Studio real: abre Sonidos, agrega el sonido y lo deja en -60 dB; aviso claro si TikTok no tiene la canción",
- "url": "https://thepedro0515.github.io/anime-edit-ai/actualizaciones/aea-3.35.5.zip",
- "sha256": "bc9db2f955e166e43896ccf69d82f85f2b2435ee30d5993d3a83185011591143",
- "tamano": 2090213
+ "version": "3.35.6",
+ "notas": "3.35.6: la extensión baja la lista de Sonidos hasta encontrar la canción exacta (título y artista)",
+ "url": "https://thepedro0515.github.io/anime-edit-ai/actualizaciones/aea-3.35.6.zip",
+ "sha256": "366135b3b301be6df7e4d956129c5ec6dcb2a32e752abec918ab3b9764871b9e",
+ "tamano": 2092045
 }
