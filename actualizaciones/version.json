@@ -1,7 +1,7 @@
 {
- "version": "3.38.0",
- "notas": "3.38.0: clips e intros en la máxima calidad (hasta 4K), sin franjas negras, sin cámara lenta sin querer; transiciones pesadas apagadas y botón para quitarlas todas",
- "url": "https://thepedro0515.github.io/anime-edit-ai/actualizaciones/aea-3.38.0.zip",
- "sha256": "d80acbba61cbf5608f02fc967f0483dbd5b92700fb427d04cdae3540b4ab2a18",
- "tamano": 2155402
+ "version": "3.39.0",
+ "notas": "3.39.0: elegir personaje al instante (opciones inmediatas, IA más rápida y recordada) y personajes de anime, series y películas o mezcla",
+ "url": "https://thepedro0515.github.io/anime-edit-ai/actualizaciones/aea-3.39.0.zip",
+ "sha256": "6cda13c81935725c726a3b81a19267da8988aa55815ae0606b9847501eecd6f2",
+ "tamano": 2167632
 }
