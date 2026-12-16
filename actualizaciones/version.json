@@ -1,7 +1,7 @@
 {
- "version": "3.39.0",
- "notas": "3.39.0: elegir personaje al instante (opciones inmediatas, IA más rápida y recordada) y personajes de anime, series y películas o mezcla",
- "url": "https://thepedro0515.github.io/anime-edit-ai/actualizaciones/aea-3.39.0.zip",
- "sha256": "6cda13c81935725c726a3b81a19267da8988aa55815ae0606b9847501eecd6f2",
- "tamano": 2167632
+ "version": "3.39.1",
+ "notas": "3.39.1: personajes variados aunque la IA no responda, no repite los recientes y avisa por qué la IA no eligió",
+ "url": "https://thepedro0515.github.io/anime-edit-ai/actualizaciones/aea-3.39.1.zip",
+ "sha256": "e12bad793bdec34948103cc0a9d916e97f2df0b1ee8ab375910a70676e33f064",
+ "tamano": 2171803
 }
