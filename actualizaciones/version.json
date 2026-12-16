@@ -1,7 +1,7 @@
 {
- "version": "3.35.4",
- "notas": "3.35.4: espera bien a que abra el editor de TikTok con videos grandes; el registro de subidas ya no se daña",
- "url": "https://thepedro0515.github.io/anime-edit-ai/actualizaciones/aea-3.35.4.zip",
- "sha256": "647c313dde49a69ca1ca7e5d06187f20e5910e0d51baaa074c3c03beac3fdd33",
- "tamano": 2088424
+ "version": "3.35.5",
+ "notas": "3.35.5: subida probada en TikTok Studio real: abre Sonidos, agrega el sonido y lo deja en -60 dB; aviso claro si TikTok no tiene la canción",
+ "url": "https://thepedro0515.github.io/anime-edit-ai/actualizaciones/aea-3.35.5.zip",
+ "sha256": "bc9db2f955e166e43896ccf69d82f85f2b2435ee30d5993d3a83185011591143",
+ "tamano": 2090213
 }
