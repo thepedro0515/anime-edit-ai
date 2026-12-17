@@ -1,7 +1,7 @@
 {
- "version": "3.40.13",
- "notas": "3.40.13: arreglado que el programa no abría en la 3.40.12",
- "url": "https://thepedro0515.github.io/anime-edit-ai/actualizaciones/aea-3.40.13.zip",
- "sha256": "37469079f17309d817b04f7dc5e22de89c87cce84b51401ce2f81149fb5c7f4b",
- "tamano": 2257541
+ "version": "3.40.14",
+ "notas": "3.40.14: el borrador para la revisión ya no se queda trabado (se libera la tarjeta antes y nunca tarda más de 2,5 min)",
+ "url": "https://thepedro0515.github.io/anime-edit-ai/actualizaciones/aea-3.40.14.zip",
+ "sha256": "361fcc8786d77575043355d93711fc15723efe490cefb1534893271ecd2acbe5",
+ "tamano": 2258750
 }
