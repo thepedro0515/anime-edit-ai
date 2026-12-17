@@ -1,7 +1,7 @@
 {
- "version": "3.40.16",
- "notas": "3.40.16: si el sonido oficial no existe, busca la canción por nombre; anota en el registro qué congela la ventana",
- "url": "https://thepedro0515.github.io/anime-edit-ai/actualizaciones/aea-3.40.16.zip",
- "sha256": "ea0fd6220ccc1434f77d7ffca5e902a090e0a76702bf7c3e98c138bc889cae6a",
- "tamano": 2263157
+ "version": "3.40.17",
+ "notas": "3.40.17: al elegir una campaña la canción se baja sin congelar la ventana; botón para buscarla otra vez",
+ "url": "https://thepedro0515.github.io/anime-edit-ai/actualizaciones/aea-3.40.17.zip",
+ "sha256": "9091a4196ad60e9fc3af15d5e48d4b63a9091a101e972c193c5b37898b6458a0",
+ "tamano": 2265541
 }
