@@ -1,7 +1,7 @@
 {
- "version": "3.40.7",
- "notas": "3.40.7: el botón Reiniciar después de actualizar ahora cierra y vuelve a abrir el programa solo",
- "url": "https://thepedro0515.github.io/anime-edit-ai/actualizaciones/aea-3.40.7.zip",
- "sha256": "011c36b8c2bb859e4c314be038ee30abb44393b3f97d8c45054b2e0def919ba5",
- "tamano": 2214190
+ "version": "3.40.8",
+ "notas": "3.40.8: las campañas de Clipster usan su sonido oficial de TikTok (exacto, sin buscar en YouTube), con sus reglas y desde el segundo que piden",
+ "url": "https://thepedro0515.github.io/anime-edit-ai/actualizaciones/aea-3.40.8.zip",
+ "sha256": "b299d785e5de07d45ca930c6b473b4381a633d487dd4df6020467b71830f4414",
+ "tamano": 2222811
 }
