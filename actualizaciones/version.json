@@ -1,7 +1,7 @@
 {
- "version": "3.40.19",
- "notas": "3.40.19: un clip dañado ya no deja el edit trabado para siempre al buscar las partes épicas",
- "url": "https://thepedro0515.github.io/anime-edit-ai/actualizaciones/aea-3.40.19.zip",
- "sha256": "f9312016e6f152b0efd2eed3660a10d8f6a75e6c78cbe7c3512a817ee52ac367",
- "tamano": 2267606
+ "version": "3.40.20",
+ "notas": "3.40.20: la IA local mira las escenas con la tarjeta libre y nunca más de 5 min; aviso si conviene el modelo rápido",
+ "url": "https://thepedro0515.github.io/anime-edit-ai/actualizaciones/aea-3.40.20.zip",
+ "sha256": "2b24416075dccfac2a886a2b47938d579605b47322245ef2789e8da61ad852a9",
+ "tamano": 2269050
 }
