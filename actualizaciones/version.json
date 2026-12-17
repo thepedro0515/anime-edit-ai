@@ -1,7 +1,7 @@
 {
- "version": "3.40.6",
- "notas": "3.40.6: la comprobación de la IA es instantánea (ya no carga toda la IA para revisarla)",
- "url": "https://thepedro0515.github.io/anime-edit-ai/actualizaciones/aea-3.40.6.zip",
- "sha256": "22b0da9c795f3f58a72da35b2dcc88857c530247eddc9b987979c0bd31e8e970",
- "tamano": 2212390
+ "version": "3.40.7",
+ "notas": "3.40.7: el botón Reiniciar después de actualizar ahora cierra y vuelve a abrir el programa solo",
+ "url": "https://thepedro0515.github.io/anime-edit-ai/actualizaciones/aea-3.40.7.zip",
+ "sha256": "011c36b8c2bb859e4c314be038ee30abb44393b3f97d8c45054b2e0def919ba5",
+ "tamano": 2214190
 }
