@@ -1,7 +1,7 @@
 {
- "version": "3.40.15",
- "notas": "3.40.15: la intro ya no llena la memoria con capítulos largos; cada edit deja un registro con el tiempo de cada paso",
- "url": "https://thepedro0515.github.io/anime-edit-ai/actualizaciones/aea-3.40.15.zip",
- "sha256": "5bd9582319966d2e4dbf8f46b427a916d37790093b93efd7a9bb82ec4d90069c",
- "tamano": 2261895
+ "version": "3.40.16",
+ "notas": "3.40.16: si el sonido oficial no existe, busca la canción por nombre; anota en el registro qué congela la ventana",
+ "url": "https://thepedro0515.github.io/anime-edit-ai/actualizaciones/aea-3.40.16.zip",
+ "sha256": "ea0fd6220ccc1434f77d7ffca5e902a090e0a76702bf7c3e98c138bc889cae6a",
+ "tamano": 2263157
 }
