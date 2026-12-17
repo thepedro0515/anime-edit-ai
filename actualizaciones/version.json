@@ -1,7 +1,7 @@
 {
- "version": "3.40.20",
- "notas": "3.40.20: la IA local mira las escenas con la tarjeta libre y nunca más de 5 min; aviso si conviene el modelo rápido",
- "url": "https://thepedro0515.github.io/anime-edit-ai/actualizaciones/aea-3.40.20.zip",
- "sha256": "2b24416075dccfac2a886a2b47938d579605b47322245ef2789e8da61ad852a9",
- "tamano": 2269050
+ "version": "3.40.21",
+ "notas": "3.40.21: al empezar un edit se libera la memoria de la IA local y se avisa si a la PC le queda poca memoria",
+ "url": "https://thepedro0515.github.io/anime-edit-ai/actualizaciones/aea-3.40.21.zip",
+ "sha256": "81e655aa17004052da6fcff071a4746d043a92d22d6ae398aea2b2b7fe451d73",
+ "tamano": 2270788
 }
