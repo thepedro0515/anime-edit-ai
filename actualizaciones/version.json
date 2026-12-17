@@ -1,7 +1,7 @@
 {
- "version": "3.40.8",
- "notas": "3.40.8: las campañas de Clipster usan su sonido oficial de TikTok (exacto, sin buscar en YouTube), con sus reglas y desde el segundo que piden",
- "url": "https://thepedro0515.github.io/anime-edit-ai/actualizaciones/aea-3.40.8.zip",
- "sha256": "b299d785e5de07d45ca930c6b473b4381a633d487dd4df6020467b71830f4414",
- "tamano": 2222811
+ "version": "3.40.9",
+ "notas": "3.40.9: nueva ventana de campañas: buscador, filtros, portadas, reglas claras y reproductor con barra para adelantar",
+ "url": "https://thepedro0515.github.io/anime-edit-ai/actualizaciones/aea-3.40.9.zip",
+ "sha256": "a942278c90265b6b9e8e0424239c02d0bb87b0edf5c07a650172a990cded8977",
+ "tamano": 2252285
 }
