@@ -1,7 +1,7 @@
 {
- "version": "3.40.1",
- "notas": "3.40.1: la IA se instala sin llenar el disco principal; Ollama guarda sus modelos en la carpeta elegida",
- "url": "https://thepedro0515.github.io/anime-edit-ai/actualizaciones/aea-3.40.1.zip",
- "sha256": "597af2e477455571b4df7bb83d06e70bb90ce56aec1e158fd217b8d836b8fcca",
- "tamano": 2205037
+ "version": "3.40.2",
+ "notas": "3.40.2: descargas que no fallan por certificado (Ollama e Instalar IA); mover no baja Ollama si no está instalado y nunca mete el programa dentro de sí mismo",
+ "url": "https://thepedro0515.github.io/anime-edit-ai/actualizaciones/aea-3.40.2.zip",
+ "sha256": "5c4b4229e180563980bc84fd302d8593b5875391ee830136f45799b1afc5ee48",
+ "tamano": 2209493
 }
