@@ -1,7 +1,7 @@
 {
- "version": "3.40.11",
- "notas": "3.40.11: lee TODAS las campañas de Clipster (no solo tus nichos) y en las de YouTube usa el enlace exacto que da la campaña",
- "url": "https://thepedro0515.github.io/anime-edit-ai/actualizaciones/aea-3.40.11.zip",
- "sha256": "fa9727a4e20703a4118b3adfee3183b7764779f2729556f8353d1ba9dda7d244",
- "tamano": 2254546
+ "version": "3.40.12",
+ "notas": "3.40.12: arreglado el cierre de golpe del programa (un trabajo en segundo plano se reemplazaba mientras seguía corriendo)",
+ "url": "https://thepedro0515.github.io/anime-edit-ai/actualizaciones/aea-3.40.12.zip",
+ "sha256": "12649014ef1ec616f5405ed04acef5b8dc0ee32683d0f00ec763090e594e5b5c",
+ "tamano": 2257192
 }
