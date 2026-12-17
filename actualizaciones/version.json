@@ -1,7 +1,7 @@
 {
- "version": "3.40.14",
- "notas": "3.40.14: el borrador para la revisión ya no se queda trabado (se libera la tarjeta antes y nunca tarda más de 2,5 min)",
- "url": "https://thepedro0515.github.io/anime-edit-ai/actualizaciones/aea-3.40.14.zip",
- "sha256": "361fcc8786d77575043355d93711fc15723efe490cefb1534893271ecd2acbe5",
- "tamano": 2258750
+ "version": "3.40.15",
+ "notas": "3.40.15: la intro ya no llena la memoria con capítulos largos; cada edit deja un registro con el tiempo de cada paso",
+ "url": "https://thepedro0515.github.io/anime-edit-ai/actualizaciones/aea-3.40.15.zip",
+ "sha256": "5bd9582319966d2e4dbf8f46b427a916d37790093b93efd7a9bb82ec4d90069c",
+ "tamano": 2261895
 }
