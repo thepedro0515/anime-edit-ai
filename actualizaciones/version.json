@@ -1,7 +1,7 @@
 {
- "version": "3.40.17",
- "notas": "3.40.17: al elegir una campaña la canción se baja sin congelar la ventana; botón para buscarla otra vez",
- "url": "https://thepedro0515.github.io/anime-edit-ai/actualizaciones/aea-3.40.17.zip",
- "sha256": "9091a4196ad60e9fc3af15d5e48d4b63a9091a101e972c193c5b37898b6458a0",
- "tamano": 2265541
+ "version": "3.40.18",
+ "notas": "3.40.18: ningún trabajo en segundo plano puede cerrar el programa de golpe (protección general)",
+ "url": "https://thepedro0515.github.io/anime-edit-ai/actualizaciones/aea-3.40.18.zip",
+ "sha256": "7f19425505b5fc7ede22f789d8ccaf401638fb31b7a84dc2c4377c489cf03ea8",
+ "tamano": 2265924
 }
