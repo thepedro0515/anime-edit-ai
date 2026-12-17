@@ -1,7 +1,7 @@
 {
- "version": "3.40.10",
- "notas": "3.40.10: si a las campañas de Clipster les falta el sonido oficial, la extensión las vuelve a leer sola",
- "url": "https://thepedro0515.github.io/anime-edit-ai/actualizaciones/aea-3.40.10.zip",
- "sha256": "fdf8f024d78635f5c02e0a4208c556122dee90d434f8b95984a08be0d1be1171",
- "tamano": 2253418
+ "version": "3.40.11",
+ "notas": "3.40.11: lee TODAS las campañas de Clipster (no solo tus nichos) y en las de YouTube usa el enlace exacto que da la campaña",
+ "url": "https://thepedro0515.github.io/anime-edit-ai/actualizaciones/aea-3.40.11.zip",
+ "sha256": "fa9727a4e20703a4118b3adfee3183b7764779f2729556f8353d1ba9dda7d244",
+ "tamano": 2254546
 }
