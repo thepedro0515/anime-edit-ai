@@ -1,7 +1,7 @@
 {
- "version": "3.40.4",
- "notas": "3.40.4: las actualizaciones se instalan aunque hayas movido todo a otro disco; conexiones con certificados de Windows",
- "url": "https://thepedro0515.github.io/anime-edit-ai/actualizaciones/aea-3.40.4.zip",
- "sha256": "5ba377c0333abf03eeb7daf9e01ea2da0e1235211f6c91fd60ab4ab715930860",
- "tamano": 2210747
+ "version": "3.40.5",
+ "notas": "3.40.5: arreglado el error que no dejaba bajar las canciones de las campañas y tendencias",
+ "url": "https://thepedro0515.github.io/anime-edit-ai/actualizaciones/aea-3.40.5.zip",
+ "sha256": "01cb1d792621d29466d101d8b79a6aed0d45f10ddce3b09157161bee3f0ca26c",
+ "tamano": 2211018
 }
