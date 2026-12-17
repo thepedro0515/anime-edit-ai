@@ -1,7 +1,7 @@
 {
- "version": "3.40.12",
- "notas": "3.40.12: arreglado el cierre de golpe del programa (un trabajo en segundo plano se reemplazaba mientras seguía corriendo)",
- "url": "https://thepedro0515.github.io/anime-edit-ai/actualizaciones/aea-3.40.12.zip",
- "sha256": "12649014ef1ec616f5405ed04acef5b8dc0ee32683d0f00ec763090e594e5b5c",
- "tamano": 2257192
+ "version": "3.40.13",
+ "notas": "3.40.13: arreglado que el programa no abría en la 3.40.12",
+ "url": "https://thepedro0515.github.io/anime-edit-ai/actualizaciones/aea-3.40.13.zip",
+ "sha256": "37469079f17309d817b04f7dc5e22de89c87cce84b51401ce2f81149fb5c7f4b",
+ "tamano": 2257541
 }
