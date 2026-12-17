@@ -1,7 +1,7 @@
 {
- "version": "3.40.5",
- "notas": "3.40.5: arreglado el error que no dejaba bajar las canciones de las campañas y tendencias",
- "url": "https://thepedro0515.github.io/anime-edit-ai/actualizaciones/aea-3.40.5.zip",
- "sha256": "01cb1d792621d29466d101d8b79a6aed0d45f10ddce3b09157161bee3f0ca26c",
- "tamano": 2211018
+ "version": "3.40.6",
+ "notas": "3.40.6: la comprobación de la IA es instantánea (ya no carga toda la IA para revisarla)",
+ "url": "https://thepedro0515.github.io/anime-edit-ai/actualizaciones/aea-3.40.6.zip",
+ "sha256": "22b0da9c795f3f58a72da35b2dcc88857c530247eddc9b987979c0bd31e8e970",
+ "tamano": 2212390
 }
