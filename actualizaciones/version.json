@@ -1,7 +1,7 @@
 {
- "version": "3.40.9",
- "notas": "3.40.9: nueva ventana de campañas: buscador, filtros, portadas, reglas claras y reproductor con barra para adelantar",
- "url": "https://thepedro0515.github.io/anime-edit-ai/actualizaciones/aea-3.40.9.zip",
- "sha256": "a942278c90265b6b9e8e0424239c02d0bb87b0edf5c07a650172a990cded8977",
- "tamano": 2252285
+ "version": "3.40.10",
+ "notas": "3.40.10: si a las campañas de Clipster les falta el sonido oficial, la extensión las vuelve a leer sola",
+ "url": "https://thepedro0515.github.io/anime-edit-ai/actualizaciones/aea-3.40.10.zip",
+ "sha256": "fdf8f024d78635f5c02e0a4208c556122dee90d434f8b95984a08be0d1be1171",
+ "tamano": 2253418
 }
