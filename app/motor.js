@@ -286,7 +286,8 @@ const Motor = (() => {
   function plan(song, clips, modeKey, D, seed = 0, title = '') {
     const M = MODES[modeKey] || MODES.equilibrado;
     const R = rng(seed + 7);
-    const start = chooseStart(song, D);
+    // la campaña puede pedir la canción desde un segundo exacto (el sonido oficial ya viene recortado)
+    const start = song.forceStart != null ? Math.max(0, Math.min(song.forceStart, song.duration - D)) : chooseStart(song, D);
     const end = start + D;
     const b = song.beats;
     let i = b.findIndex((t) => t >= start - 0.01);

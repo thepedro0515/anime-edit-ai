@@ -32,6 +32,10 @@
       <span class="ch-ico">📱</span>
       <span class="ch-txt"><b>En este teléfono</b><small>Sin PC. Cortes al ritmo, efectos, transiciones y texto.</small></span>
     </button>
+    <button class="choice camp" id="go-camp">
+      <span class="ch-ico">📣</span>
+      <span class="ch-txt"><b>Campañas de Clipster</b><small>Con su sonido oficial y sus reglas. Escúchalas y haz el edit aquí o en tu PC.</small></span>
+    </button>
     <button class="choice pc" id="go-pc">
       <span class="ch-ico">🖥️</span>
       <span class="ch-txt"><b>Con mi PC</b><small id="pc-sub">Toda la IA: escenas épicas, frase del anime, letra, 2K…</small></span>
@@ -59,6 +63,35 @@
     <p class="install small hidden" id="install-tip"></p>
   </section>
 
+  <!-- ===================== CAMPAÑAS ===================== -->
+  <section id="v-campanas" class="view">
+    <header class="top"><button class="back" data-back>‹</button><h1 class="title">Campañas</h1><button class="link" id="c-refresh">Actualizar</button></header>
+    <div class="small" id="c-state"></div>
+    <div id="c-login" class="card hidden">
+      <b>Conecta tu cuenta de Clipster</b>
+      <p class="small">Se abre Clipster dentro de la app: inicia sesión una vez y pulsa «Listo». Después tus campañas se leen solas.</p>
+      <button class="primary small-btn" id="c-connect">Conectar Clipster</button>
+      <p class="small" id="c-login-btn-note"></p>
+    </div>
+    <input type="text" id="c-search" placeholder="Buscar canción, artista o campaña" autocapitalize="off">
+    <div class="seg" id="c-filt"><button data-v="todas" class="on">Todas</button><button data-v="oficial">Sonido oficial</button><button data-v="nuevas">Nuevas</button></div>
+    <div id="c-list"></div>
+  </section>
+
+  <section id="v-campana" class="view">
+    <header class="top"><button class="back" id="cd-back">‹</button><h1 class="title">Campaña</h1></header>
+    <div class="cd-head"><div class="cd-cover" id="cd-cover"></div>
+      <div><div class="cd-song" id="cd-song"></div><div class="small" id="cd-artist"></div><div class="small acc" id="cd-src"></div></div></div>
+    <div class="small" id="cd-name"></div>
+    <div class="cd-stats" id="cd-stats"></div>
+    <button class="ghost" id="cd-play">▶ Escuchar</button>
+    <div class="card"><b>Reglas de la campaña</b><ul class="rules" id="cd-rules"></ul></div>
+    <button class="primary" id="cd-pc">🖥️ Que mi PC lo haga todo con IA</button>
+    <p class="small center" id="cd-pc-hint">Con tu PC conectada, ella elige el personaje, baja los clips y hace el edit completo.</p>
+    <button class="ghost" id="cd-here">📱 Hacer el edit en este teléfono</button>
+    <button class="link" id="cd-open">Abrir en Clipster</button>
+  </section>
+
   <!-- ===================== CREAR ===================== -->
   <section id="v-crear" class="view">
     <header class="top"><button class="back" data-back>‹</button><h1 class="title" id="crear-title">Crear edit</h1></header>
@@ -69,6 +102,11 @@
       <label class="pick"><input type="file" id="in-song" accept="audio/*,video/*"><span id="song-name">Elegir canción (MP3, M4A, WAV o un video)</span></label>
       <canvas id="song-wave" class="wave hidden" height="60"></canvas>
       <div class="small" id="song-info"></div>
+      <div class="oido hidden" id="oido-box">
+        <div class="small" id="oido-txt"></div>
+        <div class="field">Personajes que le quedan (toca uno para buscar sus clips)</div>
+        <div class="pjs" id="oido-pjs"></div>
+      </div>
     </div>
 
     <div class="card step">
@@ -133,6 +171,8 @@
 </div>
 <div id="toast"></div>
 <script src="motor.js"></script>
+<script src="oido.js"></script>
 <script src="app.js"></script>
+<script src="campanas.js"></script>
 </body>
 </html>

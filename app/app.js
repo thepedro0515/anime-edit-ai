@@ -174,6 +174,8 @@ window.aeaScanned = (raw) => { if (raw) connectFromLink(raw); };
 window.aeaBack = () => {
   const cur = ($('.view.active') || {}).id;
   if (cur === 'v-inicio' || !cur) return false;
+  if (cur === 'v-campana') { show('campanas'); return true; }
+  if (cur === 'v-campanas' && window.Camp) Camp.stop();
   if (cur === 'v-progreso') { toast('Usa «Cancelar» para detener el edit.'); return true; }
   show('inicio'); return true;
 };
@@ -222,11 +224,12 @@ function renderModes() {
   const list = modeList();
   if (!list.find((m) => m.id === S.mode)) S.mode = list[0].id;
   list.forEach((m) => {
-    const b = document.createElement('button'); b.className = 'mode' + (m.id === S.mode ? ' on' : '');
+    const b = document.createElement('button'); b.className = 'mode' + (m.id === S.mode ? ' on' : ''); b.dataset.mode = m.id;
     b.appendChild(makePrev(m.id.startsWith('aprendido') ? 'aprendido' : m.id, m.color, 150, 64));
     const t = document.createElement('b'); t.textContent = m.nombre; b.appendChild(t);
     const d = document.createElement('small'); d.textContent = m.desc; b.appendChild(d);
-    b.onclick = () => { S.mode = m.id; $$('.mode').forEach((x) => x.classList.remove('on')); b.classList.add('on'); };
+    b.onclick = (ev) => { S.mode = m.id; $$('.mode').forEach((x) => x.classList.remove('on')); b.classList.add('on');
+      if (ev && ev.isTrusted) S.modeTouched = true; };
     box.appendChild(b);
   });
 }
@@ -263,7 +266,7 @@ function drawWave(a) {
   const W = cv.width = cv.clientWidth * 2, H = cv.height = 120, c = cv.getContext('2d');
   c.clearRect(0, 0, W, H);
   const n = a.inten.length;
-  const st = Motor.chooseStart(a, S.dur), x0 = st / a.duration * W, x1 = (st + S.dur) / a.duration * W;
+  const st = a.forceStart != null ? Math.max(0, Math.min(a.forceStart, a.duration - S.dur)) : Motor.chooseStart(a, S.dur), x0 = st / a.duration * W, x1 = (st + S.dur) / a.duration * W;
   c.fillStyle = 'rgba(255,45,149,.16)'; c.fillRect(x0, 0, x1 - x0, H);
   for (let i = 0; i < n; i++) {
     const x = a.beats[i] / a.duration * W, h = 8 + a.inten[i] * (H - 16);
@@ -274,6 +277,31 @@ function drawWave(a) {
 }
 $('#in-song').onchange = async (e) => {
   const f = e.target.files[0]; if (!f) return;
+  S.campaign = null; S.forceStart = null;
+  await setSong(f);
+};
+async function showOido(a) {  // el oído: cómo suena, el modo que le queda y personajes del cerebro
+  try {
+    const p = Oido.analyze(a);
+    S.oido = p;
+    $('#oido-txt').textContent = '👂 ' + p.texto + (S.campaign && S.forceStart ? ` · la campaña pide desde ${S.forceStart}s` : '');
+    const pick = $(`#modes [data-mode="${p.modoEdit}"]`);
+    if (pick && !S.modeTouched) { pick.click(); toast(`Modo «${pick.querySelector('b').textContent}»: es el que mejor le queda a esta canción.`); }
+    const pjs = await Oido.suggest(p);
+    $('#oido-pjs').innerHTML = pjs.map((c, i) => `<button class="pj" data-i="${i}"><b>${c.nombre}</b><small>${c.obra} · ${c.vibra}</small></button>`).join('');
+    $$('#oido-pjs .pj').forEach((b) => b.onclick = () => {
+      const c = pjs[+b.dataset.i];
+      $('#in-pj').value = c.nombre; if ($('#in-anime')) $('#in-anime').value = c.obra;
+      Oido.remember(c.nombre);
+      const q = (c.busquedas && c.busquedas[0]) || `${c.nombre} 4k scenepack`;
+      const url = 'https://www.youtube.com/results?search_query=' + encodeURIComponent(q);
+      toast(`Puse a ${c.nombre}. Abro YouTube para que bajes sus clips.`, 3500);
+      setTimeout(() => (APP ? APP.open(url) : window.open(url, '_blank')), 700);
+    });
+    $('#oido-box').classList.remove('hidden');
+  } catch (e) { $('#oido-box').classList.add('hidden'); }
+}
+async function setSong(f) {
   S.song = f; S.songA = null; S.remoteIds = null;
   $('#song-name').textContent = '🎵 ' + f.name; $('#song-name').parentElement.classList.add('ok');
   $('#song-info').textContent = fmtMB(f.size);
@@ -282,11 +310,13 @@ $('#in-song').onchange = async (e) => {
     $('#song-info').textContent = 'Escuchando la canción…';
     try {
       S.songA = await Motor.analyzeSong(f);
+      if (S.forceStart != null) S.songA.forceStart = S.forceStart;
       $('#song-info').textContent = `≈ ${Math.round(S.songA.tempo)} BPM · ${S.songA.dropTime != null ? 'drop en ' + S.songA.dropTime.toFixed(1) + ' s (línea cian)' : 'sin drop claro: uso la parte más fuerte'}`;
       drawWave(S.songA);
+      showOido(S.songA);
     } catch (err) { $('#song-info').textContent = 'No pude leer esa canción en este teléfono. Prueba con MP3 o M4A.'; S.song = null; check(); }
   }
-};
+}
 $('#in-clips').onchange = (e) => {
   const fs = [...e.target.files]; if (!fs.length) return;
   S.clips = fs; S.remoteIds = null;
@@ -312,6 +342,7 @@ async function createLocal() {
   show('progreso');
   try {
     if (!S.songA) { setProg(0.02, 'Escuchando la canción…'); S.songA = await Motor.analyzeSong(S.song); }
+    if (S.forceStart != null) S.songA.forceStart = S.forceStart;  // la campaña pide la canción desde ese segundo
     setProg(0.05, 'Mirando tus clips…', `🎵 ${Math.round(S.songA.tempo)} BPM` + (S.songA.dropTime != null ? `, drop en ${S.songA.dropTime.toFixed(1)} s` : ''));
     if (!S.clipA || S.clipA._files !== S.clips) {
       S.clipA = await Motor.analyzeClips(S.clips, (p, msg) => { if (S.cancel.v) throw new Error('cancelado'); setProg(0.05 + 0.4 * p, msg); });
