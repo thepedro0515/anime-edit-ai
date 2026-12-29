@@ -1,7 +1,7 @@
 {
- "version": "3.41.0",
- "notas": "3.41.0: el oído de la IA (género, ánimo, tonalidad, 808, cencerro, dónde explota la canción), cerebro en Obsidian con fichas de personajes, géneros, tus gustos y lecciones que aprende sola; modelos nuevos Qwen 3.5 y Gemma 4",
- "url": "https://thepedro0515.github.io/anime-edit-ai/actualizaciones/aea-3.41.0.zip",
- "sha256": "767804dd1cb1456c424bae370036b77aff6b55e2a824317eba302e6a820e8b57",
- "tamano": 2317244
+ "version": "3.41.1",
+ "notas": "3.41.1: el celular ve las campañas de la PC y puede pedirle a la PC un edit completo de una campaña; app de Android 1.1.0",
+ "url": "https://thepedro0515.github.io/anime-edit-ai/actualizaciones/aea-3.41.1.zip",
+ "sha256": "af92863c55e2ac5aaf047c49b074d183ea5a20dc7f19e71b71bcef34d83d1ce6",
+ "tamano": 2332674
 }
