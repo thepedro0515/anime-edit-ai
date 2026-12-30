@@ -1,7 +1,7 @@
 {
- "version": "3.41.2",
- "notas": "3.41.2: app del teléfono 1.2.0 (baja los clips de YouTube y hace todo sin PC)",
- "url": "https://thepedro0515.github.io/anime-edit-ai/actualizaciones/aea-3.41.2.zip",
- "sha256": "08d72d861fd6ed8b09cd82187df897de822a376680c436e008f800407a60c042",
- "tamano": 2334311
+ "version": "3.42.0",
+ "notas": "3.42.0: Escuela — la IA aprende sola a hacer mejores edits: estudia edits virales, saca recetas por género, las practica con tus clips y solo se queda con las que mejoran; lo guarda todo en Obsidian",
+ "url": "https://thepedro0515.github.io/anime-edit-ai/actualizaciones/aea-3.42.0.zip",
+ "sha256": "b791472cecfa4ff264eebba834faa6a0ea1b0b6b12bbc2954ee0da27f8d50009",
+ "tamano": 2370331
 }
