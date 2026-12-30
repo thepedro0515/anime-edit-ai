@@ -1,7 +1,7 @@
 {
- "version": "3.41.1",
- "notas": "3.41.1: el celular ve las campañas de la PC y puede pedirle a la PC un edit completo de una campaña; app de Android 1.1.0",
- "url": "https://thepedro0515.github.io/anime-edit-ai/actualizaciones/aea-3.41.1.zip",
- "sha256": "af92863c55e2ac5aaf047c49b074d183ea5a20dc7f19e71b71bcef34d83d1ce6",
- "tamano": 2332674
+ "version": "3.41.2",
+ "notas": "3.41.2: app del teléfono 1.2.0 (baja los clips de YouTube y hace todo sin PC)",
+ "url": "https://thepedro0515.github.io/anime-edit-ai/actualizaciones/aea-3.41.2.zip",
+ "sha256": "08d72d861fd6ed8b09cd82187df897de822a376680c436e008f800407a60c042",
+ "tamano": 2334311
 }

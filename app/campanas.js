@@ -166,7 +166,10 @@ const Camp = (() => {
       S.forceStart = c.desde_s || null;
       openCreate('local');
       await setSong(f);
-      toast('Ahora elige tus clips (del personaje que te sugiere la IA) y pulsa «Crear edit».', 5000);
+      if (canYT()) {  // como en la PC: personaje, clips de YouTube y edit, todo solo
+        toast('Listo el sonido. Elijo el personaje y bajo sus clips…', 3500);
+        await autoAll();
+      } else toast('Ahora elige tus clips (del personaje que te sugiere la IA) y pulsa «Crear edit».', 5000);
     } catch (e) { toast(e.message, 5000); }
   }
 

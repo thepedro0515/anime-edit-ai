@@ -293,6 +293,7 @@ async function showOido(a) {  // el oído: cómo suena, el modo que le queda y p
       const c = pjs[+b.dataset.i];
       $('#in-pj').value = c.nombre; if ($('#in-anime')) $('#in-anime').value = c.obra;
       Oido.remember(c.nombre);
+      if (canYT()) { autoAll(c); return; }
       const q = (c.busquedas && c.busquedas[0]) || `${c.nombre} 4k scenepack`;
       const url = 'https://www.youtube.com/results?search_query=' + encodeURIComponent(q);
       toast(`Puse a ${c.nombre}. Abro YouTube para que bajes sus clips.`, 3500);
@@ -319,16 +320,111 @@ async function setSong(f) {
 }
 $('#in-clips').onchange = (e) => {
   const fs = [...e.target.files]; if (!fs.length) return;
+  setClips(fs);
+};
+function setClips(fs) {
   S.clips = fs; S.remoteIds = null;
   $('#clips-name').textContent = `🎬 ${fs.length} clip(s) · ${fmtMB(fs.reduce((p, f) => p + f.size, 0))}`;
   $('#clips-name').parentElement.classList.add('ok');
   $('#clips-list').innerHTML = fs.slice(0, 8).map((f) => `<span>${f.name.slice(0, 22)}</span>`).join('') + (fs.length > 8 ? `<span>+${fs.length - 8}</span>` : '');
   check();
-};
+}
+
+// ------------------------------------------------------------------ todo con IA en el teléfono
+// Como en la PC: el oído elige el modo, el cerebro el personaje, yt-dlp (dentro de la app) busca y baja sus
+// clips de YouTube en la mejor calidad, y el motor del teléfono hace el edit. Sin PC.
+const canYT = () => !!(APP && APP.ytSearch);
+const YTW = {};
+window.aeaYt = (id, p) => { const f = YTW[id]; if (f) f(+p || 0); };
+function ytSearch(q, n = 8) {
+  const id = 's' + Math.random().toString(36).slice(2);
+  return new Promise((res) => { HTTPW[id] = ([code, text]) => {
+    let j = {}; try { j = JSON.parse(text || '{}'); } catch (e) {}
+    res(code === 200 ? (j.entries || []) : []);
+  }; APP.ytSearch(id, q, n); });
+}
+function ytDownload(url, name, onProg) {
+  const id = 'y' + Math.random().toString(36).slice(2);
+  YTW[id] = onProg || (() => {});
+  return new Promise((res) => { WAIT[id] = (st) => { delete YTW[id]; res(st); }; APP.ytDownload(id, url, name, 1080); S.ytNow = id; });
+}
+function clipScore(e) {
+  const t = `${e.title || ''}`.toLowerCase();
+  let s = 0;
+  if (/4k|2160|1440|1080|\bhd\b|60fps/.test(t)) s += 2;
+  if (/scene ?pack|raw|clips|twixtor|no text|sin texto/.test(t)) s += 2.5;
+  if (/\bamv\b|\bedit\b|tiktok|reac|lyrics|review|explained|ranking|top ?\d|meme|trailer|shorts|compilation/.test(t)) s -= 5;
+  const d = +e.duration || 0;
+  if (d && (d < 8 || d > 900)) s -= 10; else if (d >= 25 && d <= 420) s += 1;
+  return s;
+}
+async function autoClips(c, howMany = 4) {
+  const qs = (c.busquedas && c.busquedas.length ? c.busquedas : [`${c.nombre} 4k scenepack no text`, `${c.nombre} ${c.obra || ''} 4k twixtor`]).slice(0, 3);
+  setProg(0.03, `Buscando clips de ${c.nombre} en YouTube…`, '🔎 ' + qs.join(' · '));
+  const seen = new Set(), all = [];
+  for (const q of qs) {
+    for (const e of await ytSearch(q, 8)) {
+      if (!e.id || seen.has(e.id)) continue;
+      seen.add(e.id); all.push({ ...e, q, sc: clipScore(e) });
+    }
+  }
+  const pick = all.filter((e) => e.sc > -3).sort((a, b) => b.sc - a.sc).slice(0, howMany + 2);
+  if (!pick.length) throw new Error(`No encontré clips de ${c.nombre} en YouTube.`);
+  const files = [];
+  for (let i = 0; i < pick.length && files.length < howMany; i++) {
+    const e = pick[i];
+    if (S.cancel && S.cancel.v) throw new Error('cancelado');
+    const base = files.length;
+    setProg(0.05 + 0.4 * base / howMany, `Bajando clip ${base + 1} de ${howMany}…`, `⬇ ${String(e.title || e.id).slice(0, 70)}`);
+    const st = await ytDownload(`https://www.youtube.com/watch?v=${e.id}`, `clip-${e.id}`,
+      (p) => setProg(0.05 + 0.4 * (base + Math.max(0, p) / 100) / howMany, `Bajando clip ${base + 1} de ${howMany}… ${Math.round(p)}%`));
+    if (!st || !st.startsWith('/edits/')) { setProg(null, null, '   ⚠ no se pudo: ' + String(st || '').replace(/^error:/, '').slice(0, 90)); continue; }
+    const r = await fetch(st);
+    const blob = r.ok ? await r.blob() : null;
+    if (!blob || blob.size < 50 * 1024) { setProg(null, null, '   ⚠ el archivo llegó vacío, pruebo otro'); continue; }
+    files.push(new File([blob], `${c.nombre} ${base + 1}.mp4`, { type: blob.type || 'video/mp4' }));
+  }
+  if (!files.length) throw new Error('No pude bajar ningún clip (YouTube los bloqueó o son muy largos).');
+  return files;
+}
+async function autoAll(pjChoice) {
+  if (!canYT()) { toast('Actualiza la app de Android para bajar clips solos (1.2.0).', 4500); return; }
+  if (!S.song) { toast('Primero elige la canción.'); return; }
+  const AC = window.AudioContext || window.webkitAudioContext;  // el audio nace del toque (lo pide Android/iPhone)
+  if (!S.audioCtx) S.audioCtx = new AC();
+  S.audioCtx.resume();
+  S.cancel = { v: false };
+  if (APP) APP.keepAwake(true);
+  $('#p-log').textContent = ''; $('.preview-wrap').classList.add('hidden'); $('#p-tip').classList.remove('hidden');
+  show('progreso');
+  try {
+    if (!S.songA) { setProg(0.01, 'Escuchando la canción…'); S.songA = await Motor.analyzeSong(S.song); }
+    if (S.forceStart != null) S.songA.forceStart = S.forceStart;
+    const p = S.oido || Oido.analyze(S.songA);
+    setProg(0.02, 'Escuché la canción', '👂 ' + p.texto);
+    const c = pjChoice || (await Oido.suggest(p))[0];
+    if (!c) throw new Error('No encontré un personaje para esta canción.');
+    Oido.remember(c.nombre);
+    $('#in-pj').value = c.nombre;
+    setProg(0.03, `Personaje: ${c.nombre}`, `🧠 ${c.nombre} (${c.obra}) — ${c.vibra}`);
+    const pick = $(`#modes [data-mode="${p.modoEdit}"]`);
+    if (pick && !S.modeTouched) pick.click();
+    const files = await autoClips(c, 4);
+    setClips(files);
+    setProg(0.46, 'Clips listos: hago el edit…', `🎬 ${files.length} clips de ${c.nombre}`);
+    if (S.cancel.v) throw new Error('cancelado');
+    S.autoRun = true;
+    try { await createLocal(); } finally { S.autoRun = false; }
+  } catch (e) {
+    if (APP) APP.keepAwake(false);
+    if (String(e.message).includes('cancelado')) { show('crear'); toast('Cancelado'); return; }
+    setProg(0, '❌ ' + e.message); toast(e.message, 5000);
+  }
+}
 
 // ------------------------------------------------------------------ crear: en el teléfono
 function setProg(p, stage, line) {
-  $('#p-bar').style.width = Math.round(Math.max(0, Math.min(1, p)) * 100) + '%';
+  if (p != null) $('#p-bar').style.width = Math.round(Math.max(0, Math.min(1, p)) * 100) + '%';
   if (stage) $('#p-stage').textContent = stage;
   if (line) { const l = $('#p-log'); l.textContent += line + '\n'; l.scrollTop = l.scrollHeight; }
 }
@@ -337,8 +433,9 @@ async function createLocal() {
   const AC = window.AudioContext || window.webkitAudioContext;
   if (!S.audioCtx) S.audioCtx = new AC();
   S.audioCtx.resume();
-  S.cancel = { v: false };
-  $('#p-log').textContent = ''; $('.preview-wrap').classList.remove('hidden'); $('#p-tip').classList.remove('hidden');
+  if (!S.autoRun) S.cancel = { v: false };
+  if (!S.autoRun) $('#p-log').textContent = '';
+  $('.preview-wrap').classList.remove('hidden'); $('#p-tip').classList.remove('hidden');
   show('progreso');
   try {
     if (!S.songA) { setProg(0.02, 'Escuchando la canción…'); S.songA = await Motor.analyzeSong(S.song); }
@@ -477,10 +574,12 @@ $('#btn-save').addEventListener('click', async (e) => {
 $('#btn-scan').onclick = () => { if (APP) APP.scan(); };
 $('#btn-link').onclick = () => connectFromLink($('#in-link').value);
 $('#btn-again').onclick = () => { S.seed += 1; (S.where === 'pc' && S.pc ? createPC(true) : createLocal()); };
-$('#btn-cancel').onclick = () => { S.cancel.v = true; $('#p-stage').textContent = 'Cancelando…'; };
+$('#btn-cancel').onclick = () => { S.cancel.v = true; $('#p-stage').textContent = 'Cancelando…';
+  if (S.ytNow && APP && APP.ytCancel) APP.ytCancel(S.ytNow); };
 $$('[data-home]').forEach((b) => b.onclick = () => show('inicio'));
 $$('[data-back]').forEach((b) => b.onclick = () => show('inicio'));
 $('#btn-crear').onclick = () => (S.where === 'pc' ? createPC() : createLocal());
+$('#btn-auto').onclick = () => autoAll();
 $('#go-local').onclick = () => openCreate('local');
 $('#go-pc').onclick = () => {
   if (S.pc) return openCreate('pc');
