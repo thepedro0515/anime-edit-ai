@@ -397,6 +397,7 @@ async function autoAll(pjChoice) {
   S.cancel = { v: false };
   if (APP) APP.keepAwake(true);
   $('#p-log').textContent = ''; $('.preview-wrap').classList.add('hidden'); $('#p-tip').classList.remove('hidden');
+  bgTip();
   show('progreso');
   try {
     if (!S.songA) { setProg(0.01, 'Escuchando la canción…'); S.songA = await Motor.analyzeSong(S.song); }
@@ -420,8 +421,19 @@ async function autoAll(pjChoice) {
     if (APP) APP.keepAwake(false);
     if (String(e.message).includes('cancelado')) { show('crear'); toast('Cancelado'); return; }
     setProg(0, '❌ ' + e.message); toast(e.message, 5000);
+    notice('❌ El edit no salió', String(e.message).slice(0, 120));
   }
 }
+
+// ------------------------------------------------------------------ segundo plano (ventanita flotante)
+window.aeaPip = (on) => document.body.classList.toggle('pip', !!on);
+function notice(title, text) { try { if (APP && APP.notice) APP.notice(title, text); } catch (e) {} }
+function bgTip() {
+  $('#p-tip').textContent = canBg()
+    ? '📱 Puedes salir y usar el teléfono: el edit sigue en una ventanita flotante. Solo no bloquees la pantalla ni cierres la ventanita.'
+    : 'Deja la pantalla encendida y la app abierta mientras se graba.';
+}
+const canBg = () => { try { return !!(APP && APP.canPip && APP.canPip()); } catch (e) { return false; } };
 
 // ------------------------------------------------------------------ crear: en el teléfono
 function setProg(p, stage, line) {
@@ -437,6 +449,7 @@ async function createLocal() {
   if (!S.autoRun) S.cancel = { v: false };
   if (!S.autoRun) $('#p-log').textContent = '';
   $('.preview-wrap').classList.remove('hidden'); $('#p-tip').classList.remove('hidden');
+  bgTip();
   show('progreso');
   try {
     if (!S.songA) { setProg(0.02, 'Escuchando la canción…'); S.songA = await Motor.analyzeSong(S.song); }
@@ -451,16 +464,33 @@ async function createLocal() {
     const plan = Motor.plan(S.songA, S.clipA, S.mode, S.dur, S.seed, $('#in-pj').value);
     setProg(0.48, 'Grabando el edit…', `🎬 ${plan.shots.length} cortes · modo ${Motor.MODES[S.mode].name}`);
     if (APP) APP.keepAwake(true);
-    const out = await Motor.render(S.songA, plan, S.clips, {
-      canvas: $('#render-canvas'), audioCtx: S.audioCtx, quality: S.lq, cancel: S.cancel,
-      onProgress: (p) => setProg(0.48 + 0.52 * p, `Grabando el edit… ${Math.round(p * 100)}%`),
-    });
+    let out = null;
+    for (let intento = 0; intento < 4; intento++) {
+      // la grabación es en tiempo real: si la pantalla se apaga a la mitad, el video saldría congelado,
+      // así que se corta y se vuelve a grabar desde el principio cuando la pantalla vuelve
+      const st = { hidden: false };
+      const onVis = () => { if (document.hidden) st.hidden = true; };
+      document.addEventListener('visibilitychange', onVis);
+      const cancel = { get v() { return S.cancel.v || st.hidden; } };
+      try {
+        out = await Motor.render(S.songA, plan, S.clips, {
+          canvas: $('#render-canvas'), audioCtx: S.audioCtx, quality: S.lq, cancel,
+          onProgress: (p) => setProg(0.48 + 0.52 * p, `Grabando el edit… ${Math.round(p * 100)}%`),
+        });
+      } finally { document.removeEventListener('visibilitychange', onVis); }
+      if (S.cancel.v || !st.hidden) break;
+      out = null;
+      setProg(0.48, 'Grabando el edit…', '📴 Se apagó la pantalla a mitad de la grabación: vuelvo a grabar desde el principio');
+      while (document.hidden) await new Promise((r) => setTimeout(r, 500));
+    }
     if (!out) throw new Error('cancelado');
     const name = `AnimeEdit-${Motor.MODES[S.mode].name.replace(/[^\w]+/g, '')}-${Date.now() % 1e6}.${out.ext}`;
     openResult({ blob: out.blob, name, mime: out.mime });
+    notice('✅ Tu edit está listo', 'Toca para verlo y subirlo.');
   } catch (e) {
     if (String(e.message).includes('cancelado')) { show('crear'); toast('Cancelado'); return; }
     setProg(0, '❌ ' + e.message); toast(e.message, 5000);
+    notice('❌ El edit no salió', String(e.message).slice(0, 120));
   } finally { if (APP) APP.keepAwake(false); }
 }
 
@@ -518,7 +548,7 @@ async function createPC(again = false) {
       const log = (j.log || []).join('\n');
       if (log !== lastLog) { $('#p-log').textContent = log; $('#p-log').scrollTop = 1e9; lastLog = log; }
       setProg(0.3 + 0.7 * (j.progreso || 0), st + (j.etapa ? ' · ' + j.etapa : ''));
-      if (j.estado === 'listo') { openResult({ url: `${S.base}${j.video}?t=${encodeURIComponent(S.token)}`, name: j.nombre, pc: true }); loadEdits(); return; }
+      if (j.estado === 'listo') { notice('✅ Tu PC terminó el edit', 'Toca para verlo y subirlo.'); openResult({ url: `${S.base}${j.video}?t=${encodeURIComponent(S.token)}`, name: j.nombre, pc: true }); loadEdits(); return; }
       if (j.estado === 'error') throw new Error(j.error || 'La PC no pudo hacer el edit');
       if (j.estado === 'cancelado') throw new Error('cancelado');
     }

@@ -147,3 +147,13 @@ body.app .install { display: none !important; }
 .upd-banner span { flex: 1; }
 .upd-banner button { border: none; border-radius: 9px; padding: 7px 12px; font-weight: 700; color: #fff; background: var(--grad); }
 #u-state { margin: 6px 0; font-weight: 600; }
+
+/* ventanita flotante (picture-in-picture): solo la vista previa y el progreso */
+body.pip { overflow: hidden; }
+body.pip #v-progreso > header, body.pip #p-log, body.pip #p-tip, body.pip #btn-cancel { display: none !important; }
+body.pip #v-progreso.active { position: fixed; inset: 0; padding: 0; margin: 0; background: #000; animation: none; }
+body.pip #v-progreso .preview-wrap { position: absolute; inset: 0; width: 100%; max-width: none; height: 100%; margin: 0; border: 0; border-radius: 0; aspect-ratio: auto; }
+body.pip #v-progreso .preview-wrap.hidden { display: none; }
+body.pip #p-stage { position: absolute; left: 6px; right: 6px; bottom: 14px; z-index: 2; margin: 0; font-size: 11px; line-height: 1.2;
+  text-shadow: 0 1px 3px #000, 0 0 6px #000; text-align: center; }
+body.pip #v-progreso .bar { position: absolute; left: 6px; right: 6px; bottom: 5px; z-index: 2; height: 5px; }
