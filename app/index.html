@@ -22,7 +22,9 @@
     <header class="brand">
       <img src="icon-192.png" alt="" class="logo">
       <div><div class="appname">Anime Edit AI</div><div class="small" id="pc-chip">Sin conectar a tu PC</div></div>
+      <button class="gear" id="go-ajustes" aria-label="Ajustes">⚙️</button>
     </header>
+    <div class="upd-banner hidden" id="u-banner"><span id="u-banner-txt"></span><button id="u-banner-go">Actualizar</button></div>
     <h1 class="hero">¿Qué editamos hoy?</h1>
     <p class="sub">Canción, clips y un modo. En minutos tienes un edit que corta al ritmo, listo para TikTok.</p>
 
@@ -61,6 +63,21 @@
     </div>
     <a class="ghost btn hidden" id="apk-link" href="https://thepedro0515.github.io/anime-edit-ai/app/AnimeEditAI.apk">Descargar la app para Android (APK)</a>
     <p class="install small hidden" id="install-tip"></p>
+  </section>
+
+  <!-- ===================== AJUSTES ===================== -->
+  <section id="v-ajustes" class="view">
+    <header class="top"><button class="back" data-back>‹</button><h1 class="title">Ajustes</h1></header>
+    <div class="card">
+      <b>Actualizaciones</b>
+      <p class="small" id="u-cur"></p>
+      <p id="u-state"></p>
+      <p class="small" id="u-notes"></p>
+      <div class="bar hidden" id="u-bar"><i></i></div>
+      <button class="primary hidden" id="u-go">Actualizar ahora</button>
+      <div class="row2"><button class="ghost" id="u-check">Buscar ahora</button><button class="ghost hidden" id="u-skip">Saltar esta versión</button></div>
+      <label class="tg"><input type="checkbox" id="u-auto" checked><span></span>Buscar versiones nuevas al abrir la app (una vez al día)</label>
+    </div>
   </section>
 
   <!-- ===================== CAMPAÑAS ===================== -->
@@ -176,5 +193,6 @@
 <script src="oido.js"></script>
 <script src="app.js"></script>
 <script src="campanas.js"></script>
+<script src="update.js"></script>
 </body>
 </html>

@@ -175,6 +175,7 @@ window.aeaBack = () => {
   const cur = ($('.view.active') || {}).id;
   if (cur === 'v-inicio' || !cur) return false;
   if (cur === 'v-campana') { show('campanas'); return true; }
+  if (cur === 'v-ajustes') { show('inicio'); return true; }
   if (cur === 'v-campanas' && window.Camp) Camp.stop();
   if (cur === 'v-progreso') { toast('Usa «Cancelar» para detener el edit.'); return true; }
   show('inicio'); return true;

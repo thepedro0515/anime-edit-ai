@@ -218,7 +218,9 @@ const Camp = (() => {
     $('#cd-pc').onclick = editPC;
     $('#cd-back').onclick = () => show('campanas');
     $('#cd-open').onclick = () => { if (C.sel) (APP ? APP.open(C.sel.link) : window.open(C.sel.link, '_blank')); };
-    window.aeaResume = () => { if (($('.view.active') || {}).id === 'v-campanas' && !$('#c-login').classList.contains('hidden')) load(true); };
+    (window.__resume = window.__resume || []).push(() => {
+      if (($('.view.active') || {}).id === 'v-campanas' && !$('#c-login').classList.contains('hidden')) load(true);
+    });
     if (!APP || !APP.clipster) $('#c-login-btn-note').textContent = 'En el navegador las campañas vienen de tu PC.';
   }
   return { init, load, stop, C };
